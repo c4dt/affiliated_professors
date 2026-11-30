@@ -11,18 +11,26 @@
 **ORCID:** [0000-0002-2374-2248](https://orcid.org/0000-0002-2374-2248)  
 **OpenAlex:** [A5072857797](https://openalex.org/A5072857797)  
 
-Carmela Troncoso leads the SPRING Lab at EPFL (and MPI-SP) researching security and privacy engineering, including privacy-preserving systems, ML fairness/security, CSAM detection, and now end-to-end encrypted real-time media.
+Carmela Troncoso leads the SPRING Lab (EPFL & MPI-SP) researching security and privacy engineering, spanning privacy-preserving systems, ML fairness/security, CSAM detection, encrypted collaborative documents, and real-time media encryption.
 
 ## Key research
 
 - [SPRING Lab Website](https://spring.epfl.ch/)
 - [SPRING Lab GitHub](https://github.com/spring-epfl)
 - [SafeCast: E2E Encrypted Real-Time Media over IP Multicast](https://github.com/spring-epfl/SafeCast)
+- [USENIX Security '26: End-to-End Encrypted Collaborative Documents (Internet Defense Prize + Distinguished Paper Runner-up)](https://www.usenix.org/conference/usenixsecurity26/presentation/knabenhans)
 - [USENIX Security '25 Distinguished Paper: Propaganda on Telegram](https://www.usenix.org/conference/usenixsecurity25/presentation/kireev)
 - [IEEE S&P '26: Evaluating Concept Filtering Defenses (CSAM / T2I)](https://doi.org/10.1109/sp63933.2026.00251)
-- [Carmela Troncoso @ MPI-SP](https://www.mpi-sp.org/carmela-troncoso)
 
 ## Changelog
+
+### 2026-11-30
+
+### 2026-10-XX
+
+- **USENIX Security '26 — Internet Defense Prize & Distinguished Paper Runner-up:** Christian Knabenhans' paper ["End-to-End Encrypted Collaborative Documents"](https://www.usenix.org/conference/usenixsecurity26/presentation/knabenhans) won both the **Internet Defense Prize** and the **Distinguished Paper Runner-up** award at USENIX Security 2026 (August 2026). The paper extends E2EE from messaging to collaborative documents (Google Docs-style), formalizes security requirements, provides a generic framework, and builds *SignalCD* on top of Signal's group messaging protocol for investigative journalists. This is a significant dual award for the lab.
+- **Carmela received a Distinguished Reviewer Award** at USENIX Security 2026 for her service as a PC member.
+- No new GitHub repos or publications beyond what was previously tracked; `SafeCast` remains the most recently active repo (last push August 26, 2026).
 
 ### 2026-09-24
 
