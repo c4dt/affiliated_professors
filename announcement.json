@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-27",
-  "slug": "caglar-gulcehre",
-  "name": "Caglar Gulcehre",
-  "lab": "Caglar Gulcehre Lab for AI Research (CLAIRE)",
-  "one_sentence_summary": "Caglar Gulcehre leads CLAIRE at EPFL, researching efficient deep learning spanning reinforcement learning, large language model training, sequence modeling architectures (RNNs/Transformers/SSMs/diffusion), AI safety/alignment, and system-2 reasoning.",
-  "matrix_summary": "CLAIRE has two notable new developments: **RAT+** (Recurrence Augmented Attention+) was accepted at **ICML 2026**, showing a single densely pre-trained model can achieve up to 64\u00d7 inference-time attention sparsity with minimal accuracy loss at 7.6B scale. Additionally, a new preprint **\"Loopholing All the Way\" (LAW)** proposes a pure self-conditioning language model that outperforms prior diffusion LMs on reasoning tasks and approaches autoregressive models on text generation.",
+  "date": "2026-11-30",
+  "slug": "carmela-troncoso",
+  "name": "Carmela Troncoso",
+  "lab": "Security and Privacy Engineering Lab (SPRING)",
+  "one_sentence_summary": "Carmela Troncoso leads the SPRING Lab (EPFL & MPI-SP) researching security and privacy engineering, spanning privacy-preserving systems, ML fairness/security, CSAM detection, encrypted collaborative documents, and real-time media encryption.",
+  "matrix_summary": "\ud83c\udfc6 Big win for SPRING Lab at USENIX Security 2026: PhD student Christian Knabenhans' paper on End-to-End Encrypted Collaborative Documents won both the **Internet Defense Prize** and the **Distinguished Paper Runner-up** award. Carmela Troncoso also received a Distinguished Reviewer Award at the same conference.",
   "significant": true,
-  "profile_path": "professors/CAGLAR-GULCEHRE.md"
+  "profile_path": "professors/CARMELA-TRONCOSO.md"
 }

@@ -68,11 +68,11 @@ Bryan Ford leads DEDIS at EPFL, researching decentralized trust, scalable consen
 Caglar Gulcehre leads CLAIRE at EPFL, researching efficient deep learning spanning reinforcement learning, large language model training, sequence modeling architectures (RNNs/Transformers/SSMs/diffusion), AI safety/alignment, and system-2 reasoning.
 
 ### [Carmela Troncoso](professors/CARMELA-TRONCOSO.md)
-*Security and Privacy Engineering Lab (SPRING)* · last updated 2026-09-24 · ✅ reviewed
+*Security and Privacy Engineering Lab (SPRING)* · last updated 2026-11-30 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/carmela.troncoso) · [spring.epfl.ch](https://spring.epfl.ch/) · [github.com/spring-epfl](https://github.com/spring-epfl) · [ORCID 0000-0002-2374-2248](https://orcid.org/0000-0002-2374-2248) · [OpenAlex A5072857797](https://openalex.org/A5072857797)
 
-Carmela Troncoso leads the SPRING Lab at EPFL (and MPI-SP) researching security and privacy engineering, including privacy-preserving systems, ML fairness/security, CSAM detection, and now end-to-end encrypted real-time media.
+Carmela Troncoso leads the SPRING Lab (EPFL & MPI-SP) researching security and privacy engineering, spanning privacy-preserving systems, ML fairness/security, CSAM detection, encrypted collaborative documents, and real-time media encryption.
 
 ### [Charlotte Bunne](professors/CHARLOTTE-BUNNE.md)
 *Artificial Intelligence in Molecular Medicine Lab (AIMM)* · last updated 2026-09-25 · ✅ reviewed
