@@ -75,11 +75,11 @@ Caglar Gulcehre leads CLAIRE at EPFL, researching efficient deep learning spanni
 Carmela Troncoso leads the SPRING Lab (EPFL & MPI-SP) researching security and privacy engineering, spanning privacy-preserving systems, ML fairness/security, CSAM detection, encrypted collaborative documents, and real-time media encryption.
 
 ### [Charlotte Bunne](professors/CHARLOTTE-BUNNE.md)
-*Artificial Intelligence in Molecular Medicine Lab (AIMM)* · last updated 2026-09-25 · ✅ reviewed
+*Artificial Intelligence in Molecular Medicine Lab (AIMM)* · last updated 2026-12-01 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/charlotte.bunne) · [aimm.epfl.ch](https://aimm.epfl.ch/) · [github.com/bunnelab](https://github.com/bunnelab) · [ORCID 0000-0003-1431-103X](https://orcid.org/0000-0003-1431-103X) · [OpenAlex A5033283546](https://openalex.org/A5033283546)
 
-Charlotte Bunne leads the AIMM Lab at EPFL, building AI foundation models — including the newly Nature-published VirTues spatial proteomics model — to create "virtual patients" for precision oncology and drug discovery.
+Charlotte Bunne leads the AIMM Lab at EPFL, developing AI foundation models for spatial proteomics, single-cell biology, and multimodal tissue analysis to advance virtual patients for precision oncology and drug discovery.
 
 ### [Clément Pit-Claudel](professors/CLEMENT-PIT-CLAUDEL.md)
 *Systems and Formalisms Lab (SYSTEMF)* · last updated 2026-09-28 · ✅ reviewed
