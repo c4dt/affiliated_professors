@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-30",
-  "slug": "carmela-troncoso",
-  "name": "Carmela Troncoso",
-  "lab": "Security and Privacy Engineering Lab (SPRING)",
-  "one_sentence_summary": "Carmela Troncoso leads the SPRING Lab (EPFL & MPI-SP) researching security and privacy engineering, spanning privacy-preserving systems, ML fairness/security, CSAM detection, encrypted collaborative documents, and real-time media encryption.",
-  "matrix_summary": "\ud83c\udfc6 Big win for SPRING Lab at USENIX Security 2026: PhD student Christian Knabenhans' paper on End-to-End Encrypted Collaborative Documents won both the **Internet Defense Prize** and the **Distinguished Paper Runner-up** award. Carmela Troncoso also received a Distinguished Reviewer Award at the same conference.",
+  "date": "2026-12-01",
+  "slug": "charlotte-bunne",
+  "name": "Charlotte Bunne",
+  "lab": "Artificial Intelligence in Molecular Medicine Lab (AIMM)",
+  "one_sentence_summary": "Charlotte Bunne leads the AIMM Lab at EPFL, developing AI foundation models for spatial proteomics, single-cell biology, and multimodal tissue analysis to advance virtual patients for precision oncology and drug discovery.",
+  "matrix_summary": "The AIMM Lab has released **VirTues-M2**, a new multimodal foundation model (preprint Nov 2026) extending VirTues to joint histopathology + spatial proteomics analysis, and the **\"Latent Causal Diffusions\"** paper has now been formally published in *PNAS*. Additionally, Bunne gave a keynote at ESMO AI & Digital Oncology, secured new funding from the ISREC Foundation & Loterie Romande, and the lab's Cell perspective on virtual cells has now accumulated 669 citations \u2014 a remarkable surge.",
   "significant": true,
-  "profile_path": "professors/CARMELA-TRONCOSO.md"
+  "profile_path": "professors/CHARLOTTE-BUNNE.md"
 }
