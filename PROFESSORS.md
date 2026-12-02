@@ -82,7 +82,7 @@ Carmela Troncoso leads the SPRING Lab (EPFL & MPI-SP) researching security and p
 Charlotte Bunne leads the AIMM Lab at EPFL, developing AI foundation models for spatial proteomics, single-cell biology, and multimodal tissue analysis to advance virtual patients for precision oncology and drug discovery.
 
 ### [Clément Pit-Claudel](professors/CLEMENT-PIT-CLAUDEL.md)
-*Systems and Formalisms Lab (SYSTEMF)* · last updated 2026-09-28 · ✅ reviewed
+*Systems and Formalisms Lab (SYSTEMF)* · last updated 2026-12-02 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/clement.pit-claudel) · [pit-claudel.fr](https://pit-claudel.fr/clement/) · [github.com/epfl-systemf](https://github.com/epfl-systemf) · [ORCID 0000-0002-1900-3901](https://orcid.org/0000-0002-1900-3901) · [OpenAlex A5018186543](https://openalex.org/A5018186543)
 

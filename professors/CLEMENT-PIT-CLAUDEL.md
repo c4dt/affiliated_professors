@@ -32,6 +32,18 @@ Two Distinguished Paper awards arrived in January 2026, both reflecting SYSTEMF'
 
 ## Changelog
 
+### 2026-12-02
+
+- **New paper published (OOPSLA 2026)**: "A Language Approach to Fine-Grained Microarchitectural Observation" (DOI 10.1145/3839486) — co-authored with Guokai Chen, Sergi Soler, and Thomas Bourgeat. Introduces **HyperTest (HT)**, a framework with a DSL for specifying microarchitectural effects via address layout (using an SMT solver), plus flexible event-tracing constructs that link high-level software patterns to low-level hardware simulation events. Demonstrated on the XiangShan RISC-V processor. This clarifies what the "HyperTest Artifact for OOPSLA 2026" Zenodo deposit was previewing.
+- **New preprint (Nov 2026)**: "Composable Rewrites for Layouts of Algebraic Data Types" (arXiv:2611.19113, Nov 14 2026) — co-authored with Christophe Gyurgyik, Alexander Root, Benjamin Driscoll, Gabriel Radanne, and Fredrik Kjolstad. Introduces **Isomer**, a functional language with rewrite rules over ADT layouts that preserve semantics while improving performance; achieves competitive results against established compilers without layout annotations.
+- **Two new artifacts (Nov 26 2026)**: "Artifact for Verified Compilation Modulo Custom Type and Function Implementations" (Zenodo, DOI 10.5281/zenodo.24555829) and "Artifact for 'Bootstrapping a Verified Compiler for an Imperative Language in Rocq and HOL4'" (Zenodo, DOI 10.5281/zenodo.24555182) — both point to forthcoming papers on verified compilation; the bootstrapping artifact corresponds to the `verified-bootstrapping` repo (now 3 ★).
+- **New UIST 2026 paper**: "SketchMind: Toward Executable Pen-Based Sketching for Constructing Sorting Algorithms" (DOI 10.1145/3830398.3830500, Nov 2026) — a foray into educational/HCI tooling.
+- **Automatic Heap-Memory Diagrams paper published**: "Automatic Heap-Memory Diagrams for Separation-Logic Proofs" appeared in LNCS (DOI 10.1007/978-3-032-32526-6_12, Jul 2026) — now a full publication (previously only an artifact/preprint in this profile).
+- **GitHub star growth**: `camltac` now at 24 ★ (was 20), `ppx_rocq` at 8 ★ (was 5), `sepviz` at 8 ★ (was 6), `verified-bootstrapping` at 3 ★ (was 1), `lorikeet` at 3 ★ (was 2).
+- **New SYSTEMF repo `teavm-javac`**: "Java compiler in the browser" (pushed Nov 20 2026, 0 ★) — not in any prior profile.
+- **SYSTEMF now forks `CompCert`**: the formally-verified C compiler (pushed Oct 17 2026, 0 ★) — suggests potential research use/extension of CompCert.
+- **Service update**: Now listed as reviewer for EuroSys'27, HATRA'26, LPAR'26, JFLA'26 and co-organizer of PLMW@ICFP'26 and Rocq'n'Share'26 — several new service roles not in prior profile.
+
 ### 2026-09-28
 
 - **New preprint (Sep 2026)**: "A Deeper Look at Depth: Stable Generation Accounting for Quantifier Reasoning" (arXiv:2609.26345, Sep 22 2026) — co-authored with Can Cebeci, Nikolaj Bjørner, and George Candea. Addresses SMT solver instability (unsat/unknown outcome fluctuations) in program verification, showing that generation-depth accounting for quantifier instantiation in solvers like Z3 is non-confluent, and proposes a new stable accounting method that reduces instability by 94% on the Mariposa benchmark. Notable collaboration with a Microsoft Research author (Bjørner).
