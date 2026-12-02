@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-01",
-  "slug": "charlotte-bunne",
-  "name": "Charlotte Bunne",
-  "lab": "Artificial Intelligence in Molecular Medicine Lab (AIMM)",
-  "one_sentence_summary": "Charlotte Bunne leads the AIMM Lab at EPFL, developing AI foundation models for spatial proteomics, single-cell biology, and multimodal tissue analysis to advance virtual patients for precision oncology and drug discovery.",
-  "matrix_summary": "The AIMM Lab has released **VirTues-M2**, a new multimodal foundation model (preprint Nov 2026) extending VirTues to joint histopathology + spatial proteomics analysis, and the **\"Latent Causal Diffusions\"** paper has now been formally published in *PNAS*. Additionally, Bunne gave a keynote at ESMO AI & Digital Oncology, secured new funding from the ISREC Foundation & Loterie Romande, and the lab's Cell perspective on virtual cells has now accumulated 669 citations \u2014 a remarkable surge.",
+  "date": "2026-12-02",
+  "slug": "clement-pit-claudel",
+  "name": "Cl\u00e9ment Pit-Claudel",
+  "lab": "Systems and Formalisms Lab (SYSTEMF)",
+  "one_sentence_summary": "Cl\u00e9ment Pit-Claudel leads EPFL's SYSTEMF lab, researching programming languages, formal verification, and extensible compilers to build small, fast, and completely verified critical-system components.",
+  "matrix_summary": "Two significant new outputs for Cl\u00e9ment Pit-Claudel (SYSTEMF): the OOPSLA 2026 paper **HyperTest** is now fully published \u2014 a DSL framework for fine-grained microarchitectural observation on RISC-V processors using SMT-based layout reasoning \u2014 and a new preprint **Isomer** (arXiv Nov 2026) introduces composable rewrites for algebraic data type layouts to optimize compiler-generated code. Additionally, two Zenodo artifacts hint at forthcoming papers on verified compilation bootstrapping in Rocq+HOL4 and compilation modulo custom type implementations.",
   "significant": true,
-  "profile_path": "professors/CHARLOTTE-BUNNE.md"
+  "profile_path": "professors/CLEMENT-PIT-CLAUDEL.md"
 }
