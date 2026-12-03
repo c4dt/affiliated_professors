@@ -10,18 +10,32 @@
 **ORCID:** [0000-0002-2443-5741](https://orcid.org/0000-0002-2443-5741)  
 **OpenAlex:** [A5059712147](https://openalex.org/A5059712147)  
 
-Damir Filipovic holds the Swissquote Chair in Quantitative Finance at EPFL, researching term structure models, machine learning methods for fixed-income pricing, risk management, and stochastic processes.
+Damir Filipovic holds the Swissquote Chair in Quantitative Finance at EPFL, researching machine learning methods for fixed-income pricing, term structure models, stochastic optimal control, and risk management.
 
 ## Key research
 
 - [CSF Lab Website](https://www.epfl.ch/labs/csf/)
 - [EPFL People Profile](https://people.epfl.ch/damir.filipovic)
 - [Stripping the Discount Curve — A Robust Machine Learning Approach (Management Science, 2025)](https://doi.org/10.1287/mnsc.2023.01401)
-- [Shrinking the Term Structure (NBER, 2024)](https://doi.org/10.3386/w32472)
-- [Transfer Learning Across Fixed-Income Product Classes (arXiv, 2025)](https://doi.org/10.48550/arxiv.2505.07676)
-- [Sparse Portfolio Selection via Topological Data Analysis based Clustering (Quantitative Finance, 2025)](https://doi.org/10.1080/14697688.2025.2544762)
+- [Shrinking the Term Structure (Review of Finance, 2026)](https://doi.org/10.1093/rof/rfag033)
+- [Random Feature Neural Networks for Stochastic Optimal Control (arXiv, 2026)](https://doi.org/10.48550/arxiv.2611.30804)
+- [A Kernel Framework for Linear Operator Equations (arXiv, 2026)](https://doi.org/10.48550/arxiv.2611.31626)
 
 ## Changelog
+
+### 2026-12-03
+
+- **New preprints (November 2026):**
+  - *Random Feature Neural Networks for Stochastic Optimal Control* posted on arXiv (2026-11-23) — applies random feature neural networks to stochastic optimal control problems.
+  - *A Kernel Framework for Linear Operator Equations* posted on arXiv (2026-11-23) — introduces a kernel-based framework for solving linear operator equations.
+- **New SSRN working papers** (newly indexed, 2026):
+  - *Transfer Learning of Discount Curves between Bonds and Swaps: An Empirical Study*
+  - *Stripping Discount Curves Across Currencies: Transfer Learning from US Treasuries*
+  - *PanelGP: A Probabilistic Factor Model for Asset-Return Panels*
+  - *Drift-invariant Kernels for Discount Curve Models*
+- **Journal publication:** *Shrinking the Term Structure* published in **Review of Finance** (2026-08-21), previously only available as an NBER working paper.
+- **Conference paper:** *Error Propagation in Dynamic Programming: From Stochastic Control to American Option Pricing* now listed under **International Conference on Machine Learning** (ICML).
+- PhD student roster unchanged: Christophe Ludwig Beney, Joshua Hayes, Andrea Ruglioni.
 
 ### 2026-09-29
 
