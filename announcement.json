@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-03",
-  "slug": "damir-filipovic",
-  "name": "Damir Filipovic",
-  "lab": "Swissquote Chair in Quantitative Finance",
-  "one_sentence_summary": "Damir Filipovic holds the Swissquote Chair in Quantitative Finance at EPFL, researching machine learning methods for fixed-income pricing, term structure models, stochastic optimal control, and risk management.",
-  "matrix_summary": "Damir Filipovic's group has two new arXiv preprints (November 2026) on random feature neural networks for stochastic optimal control and a kernel framework for linear operator equations, plus four new SSRN working papers on transfer learning and kernel methods for discount curves. \"Shrinking the Term Structure\" is now published in Review of Finance, and the error propagation paper has been accepted at ICML.",
+  "date": "2026-12-04",
+  "slug": "david-atienza",
+  "name": "David Atienza",
+  "lab": "Embedded Systems Laboratory (ESL)",
+  "one_sentence_summary": "David Atienza leads EPFL's Embedded Systems Laboratory (ESL), pioneering system-level design for high-performance edge AI, ultra-low-power IoT/MPSoC architectures, smart wearables, CGRA compilation, and thermal-aware computing for next-generation embedded systems.",
+  "matrix_summary": "ESL's DREAMY CGRA stack (Compigra + ASTRA + Helios) for SKA radio telescope computing has been publicly featured, demonstrating near-perfect linear scaling. Additionally, PhD student Golnoosh Abdollahinejad won the Emerging Research Award at FTC 2026 Berlin for uncertainty-aware federated learning, and a new ESL paper on time-series saliency maps appeared at ICML 2026 with 10 citations already.",
   "significant": true,
-  "profile_path": "professors/DAMIR-FILIPOVIC.md"
+  "profile_path": "professors/DAVID-ATIENZA.md"
 }
