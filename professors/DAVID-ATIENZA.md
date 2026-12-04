@@ -11,7 +11,7 @@
 **ORCID:** [0000-0001-9536-4947](https://orcid.org/0000-0001-9536-4947)  
 **OpenAlex:** [A5074236306](https://openalex.org/A5074236306)  
 
-David Atienza leads EPFL's Embedded Systems Laboratory (ESL), pioneering system-level design methods for high-performance edge AI, ultra-low-power IoT/MPSoC architectures, smart wearables, CGRA compilation, and thermal-aware computing for next-generation embedded systems.
+David Atienza leads EPFL's Embedded Systems Laboratory (ESL), pioneering system-level design for high-performance edge AI, ultra-low-power IoT/MPSoC architectures, smart wearables, CGRA compilation, and thermal-aware computing for next-generation embedded systems.
 
 ## Key research
 
@@ -23,6 +23,26 @@ David Atienza leads EPFL's Embedded Systems Laboratory (ESL), pioneering system-
 - [David Atienza – EPFL People Page](https://people.epfl.ch/david.atienza)
 
 ## Changelog
+
+### 2026-12-04
+
+- **DREAMY / SEAMS project featured on ESL homepage:** A new ESL news post showcases DREAMY, a full CGRA stack (Compigra compiler + ASTRA hardware + Helios IDE) built for the Square Kilometre Array (SKA) science data processors under SNSF/ANR-funded SEAMS project. ASTRA achieves near-perfect linear scaling (3.98× speedup for 4× CGRAs on GEMM); team includes Constantinescu, Rodriguez, Wang, Ansaloni, Atienza, and collaborators at USI.
+- **PhD student Golnoosh Abdollahinejad wins Emerging Research Award (Future Technologies Conference, Berlin, Oct 2026):** Work on quantile-regression-based uncertainty in federated learning (up to 1000 clients) won the award at FTC 2026; linked to ESL's UrbanTwin flagship project.
+- **New paper – "A Programmable SoC for Heterogeneous Neural Acquisition" (arXiv, Nov 2026):** New biomedical SoC targeting heterogeneous neural signal acquisition — 0 citations, very recent.
+- **New paper – VEGA: RISC-V Vector Extension for Genome Alignment (arXiv, Nov 2026):** SW/HW co-design for genome alignment using the RVV extension — extends genomics/bioinformatics thread.
+- **New paper – "Exposing Embedded Matrix Multiplication with polyhedral transformations for CGRA compilation" (ACM TACO, Nov 2026, 1 citation):** Formally published journal version extending polyhedral CGRA compilation work.
+- **New paper – "Mixed Signals: Weight-Space Programming for EEG and ECG" (arXiv, Nov 2026, 4 citations):** Gaining traction rapidly; targets wearable biosignal neural-network weight-space methods.
+- **New paper – Murmurations: Wearable Piezoelectric Silent Speech Interface (ACM UIST 2026):** New wearable sensing modality — piezoelectric silent speech; published at top HCI venue.
+- **New paper – Pollin8: Species-Level Pollinator/Pest Counting on mW SoC (VLSI-SoC 2026):** Ultra-low-power edge AI for environmental monitoring — links to `pollin8-edge` repo.
+- **New paper – "Time series saliency maps: explaining models across multiple domains" (ICML 2026, 10 citations):** Highest-cited recent paper; published at ICML — significant ML interpretability contribution.
+- **New paper – "Why ML-based cough models do not generalize" (arXiv, Aug 2026):** Systematic cross-dataset evaluation for TB screening; linked to `tb-cough-generalization` repo.
+- **New paper – "Special Research Session: Co-designed compute memories for ultra-efficient DNN inference" (DAC 2026):** Presented at flagship EDA conference.
+- **New paper – FeatEHR-LLM (arXiv, Apr 2026, 2 citations):** LLM-based feature engineering for electronic health records — expands clinical AI thread.
+- **New paper – "How Design Choices Shape Sustainable Computing: A Hardware Accelerator Perspective" (Jun 2026):** Sustainability angle for hardware design choices.
+- **3D-ICE 4.0 citation growth:** Now at 11 citations since April 2026 publication — rapidly adopted.
+- **New repos (since last update):** `aion_framework` (Python, 4 stars, pushed Nov 2026) — new AION chip ecosystem repo; `ChipExplorer3D` (HTML, Oct 2026) — interactive 3D GDS chip viewer for educational outreach; `FL-w-Uncertainty-for-Urban-Water-Forecasting` (Python, Nov 2026) — companion repo to Golnoosh's federated learning / AquaCast urban water work.
+- **`HEEPidermis` repo still actively updated** (pushed Nov 2026, now 12 stars); `epilepsy2bids` (19 stars) and `aion_flow` (13 stars) also recently active.
+- **`szcore` seizure benchmarking platform** now at 25 stars, continuing community growth.
 
 ### 2026-09-30
 
