@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-04",
-  "slug": "david-atienza",
-  "name": "David Atienza",
-  "lab": "Embedded Systems Laboratory (ESL)",
-  "one_sentence_summary": "David Atienza leads EPFL's Embedded Systems Laboratory (ESL), pioneering system-level design for high-performance edge AI, ultra-low-power IoT/MPSoC architectures, smart wearables, CGRA compilation, and thermal-aware computing for next-generation embedded systems.",
-  "matrix_summary": "ESL's DREAMY CGRA stack (Compigra + ASTRA + Helios) for SKA radio telescope computing has been publicly featured, demonstrating near-perfect linear scaling. Additionally, PhD student Golnoosh Abdollahinejad won the Emerging Research Award at FTC 2026 Berlin for uncertainty-aware federated learning, and a new ESL paper on time-series saliency maps appeared at ICML 2026 with 10 citations already.",
+  "date": "2026-12-07",
+  "slug": "edouard-bugnion",
+  "name": "Edouard Bugnion",
+  "lab": "Data Center Systems Laboratory (DCSL)",
+  "one_sentence_summary": "Edouard Bugnion leads EPFL's DCSL, researching datacenter efficiency (low-latency networking, in-kernel scheduling) and system security (Trusted Execution Environments, virtual firmware monitors, hardware-software isolation on RISC-V), while serving as EPFL's Vice President for Innovation and Impact.",
+  "matrix_summary": "**Flashpoint** (DCSL, Bugnion) is now confirmed accepted at **ASPLOS 2027** with a full DOI ([10.1145/3845814.3850073](https://doi.org/10.1145/3845814.3850073)), completing the lab's trio of major systems-security papers (Miralis/SOSP'25, Tyche/EuroS&P'26, Flashpoint/ASPLOS'27). Two previously untracked workshop papers also surfaced: a HotOS'25 paper on lightweight hypervisor verification and a SESAME'25 paper on serverless ephemeral storage.",
   "significant": true,
-  "profile_path": "professors/DAVID-ATIENZA.md"
+  "profile_path": "professors/EDOUARD-BUGNION.md"
 }
