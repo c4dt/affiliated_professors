@@ -110,11 +110,11 @@ David Atienza leads EPFL's Embedded Systems Laboratory (ESL), pioneering system-
 Edouard Bugnion leads EPFL's DCSL, researching datacenter efficiency (low-latency networking, in-kernel scheduling) and system security (Trusted Execution Environments, virtual firmware monitors, hardware-software isolation on RISC-V), while serving as EPFL's Vice President for Innovation and Impact.
 
 ### [Florence Graezer Bideau](professors/FLORENCE-GRAEZER-BIDEAU.md)
-*Heritage, Anthropology and Technologies Research Group (HAT)* · last updated 2026-10-02 · ✅ reviewed
+*Heritage, Anthropology and Technologies Research Group (HAT)* · last updated 2026-12-08 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/florence.graezerbideau) · [epfl.ch](https://www.epfl.ch/labs/hat/fr/) · [ORCID 0000-0002-9499-1479](https://orcid.org/0000-0002-9499-1479) · [OpenAlex A5010772457](https://openalex.org/A5010772457)
 
-Florence Graezer Bideau is an anthropologist and sinologist leading EPFL's HAT lab, researching heritage governance, cultural policy, memory, and technology transmission through comparative fieldwork across Asia, Europe, and Latin America.
+Florence Graezer Bideau is an anthropologist and sinologist at EPFL's HAT lab researching heritage governance, cultural policy, memory, intangible cultural heritage, and technology transmission through comparative fieldwork across Asia, Europe, and Latin America.
 
 ### [Gaétan de Rassenfosse](professors/GAETAN-DE-RASSENFOSSE.md)
 *Chair of Science Technology and Innovation Policy (STIP)* · last updated 2026-10-05 · ✅ reviewed

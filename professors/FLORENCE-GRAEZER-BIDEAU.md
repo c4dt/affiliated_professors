@@ -10,7 +10,7 @@
 **ORCID:** [0000-0002-9499-1479](https://orcid.org/0000-0002-9499-1479)  
 **OpenAlex:** [A5010772457](https://openalex.org/A5010772457)  
 
-Florence Graezer Bideau is an anthropologist and sinologist leading EPFL's HAT lab, researching heritage governance, cultural policy, memory, and technology transmission through comparative fieldwork across Asia, Europe, and Latin America.
+Florence Graezer Bideau is an anthropologist and sinologist at EPFL's HAT lab researching heritage governance, cultural policy, memory, intangible cultural heritage, and technology transmission through comparative fieldwork across Asia, Europe, and Latin America.
 
 ## Key research
 
@@ -22,6 +22,15 @@ Florence Graezer Bideau is an anthropologist and sinologist leading EPFL's HAT l
 - [EPFL People Profile](https://people.epfl.ch/florence.graezerbideau)
 
 ## Changelog
+
+### 2026-12-08
+
+- **New paper (Nov 2026):** "La patrimonialisation du Montreux Jazz Festival à l'ère du numérique: vers une mémoire plus inclusive?" deposited in Infoscience (2026-11-25) — extends ongoing research on the heritage and digital memory of the Montreux Jazz Festival.
+- **New paper (Nov 2026):** "Les savoir-faire comme manières d'habiter le monde : regards anthropologiques sur Homo Faber et le patrimoine vivant" (2026-11-12) — theoretical contribution on craft knowledge and living heritage.
+- **New paper (Oct 2026):** "From the fiche to the list: Describing the forms and inventorying living traditions in Switzerland" (2026-10-31) — analysis of Swiss intangible cultural heritage inventory practices.
+- **Exhibition/event (Sept 2026):** Midi-Conférence and guided visit of the exhibition "Patrimoine inclusif: voix et lieux invisibilisés" (2026-09-15).
+- **New edited book chapter (Sept 2026):** "Heritage and Festival Entanglements: Changing Values, Identities, and Practices" (2026-09-01).
+- These outputs confirm an active cluster of work on **inclusive heritage**, **festival heritagization** (Montreux Jazz Festival), **Swiss ICH inventory practices**, and **living heritage / savoir-faire** — themes that were nascent in the previous profile but have now produced multiple concrete outputs.
 
 ### 2026-10-02
 

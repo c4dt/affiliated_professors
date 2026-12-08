@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-07",
-  "slug": "edouard-bugnion",
-  "name": "Edouard Bugnion",
-  "lab": "Data Center Systems Laboratory (DCSL)",
-  "one_sentence_summary": "Edouard Bugnion leads EPFL's DCSL, researching datacenter efficiency (low-latency networking, in-kernel scheduling) and system security (Trusted Execution Environments, virtual firmware monitors, hardware-software isolation on RISC-V), while serving as EPFL's Vice President for Innovation and Impact.",
-  "matrix_summary": "**Flashpoint** (DCSL, Bugnion) is now confirmed accepted at **ASPLOS 2027** with a full DOI ([10.1145/3845814.3850073](https://doi.org/10.1145/3845814.3850073)), completing the lab's trio of major systems-security papers (Miralis/SOSP'25, Tyche/EuroS&P'26, Flashpoint/ASPLOS'27). Two previously untracked workshop papers also surfaced: a HotOS'25 paper on lightweight hypervisor verification and a SESAME'25 paper on serverless ephemeral storage.",
-  "significant": true,
-  "profile_path": "professors/EDOUARD-BUGNION.md"
+  "date": "2026-12-08",
+  "slug": "florence-graezer-bideau",
+  "name": "Florence Graezer Bideau",
+  "lab": "Heritage, Anthropology and Technologies Research Group (HAT)",
+  "one_sentence_summary": "Florence Graezer Bideau is an anthropologist and sinologist at EPFL's HAT lab researching heritage governance, cultural policy, memory, intangible cultural heritage, and technology transmission through comparative fieldwork across Asia, Europe, and Latin America.",
+  "matrix_summary": "Florence Graezer Bideau's HAT lab has been active since the last update, with several new Infoscience deposits (Oct\u2013Nov 2026) on inclusive heritage, the digital heritagization of the Montreux Jazz Festival, Swiss ICH inventory practices, and living heritage/savoir-faire. These represent continued productive output rather than a single landmark development.",
+  "significant": false,
+  "profile_path": "professors/FLORENCE-GRAEZER-BIDEAU.md"
 }
