@@ -23,6 +23,15 @@ Gaétan de Rassenfosse is an innovation economist at EPFL's STIP lab studying ho
 
 ## Changelog
 
+### 2026-12-09
+
+- **New SSRN working papers (late 2026):** Two additional papers have appeared since the last update:
+  - **"Examiner Leniency and the Art of the Accidental Experiment"** (SSRN, 2026) — studies how variation in patent examiner leniency can serve as a natural experiment for causal inference on patent effects.
+  - **"Patent Pendency and Innovation in Regulated Sectors: Evidence from Pharmaceuticals and Medical Devices"** (SSRN, 2026) — extends the lab's work on patent pendency and follow-on innovation to regulated industries.
+- **Talk: "Open Data for Better Science Policy"** (Oct 2026) — Prof. de Rassenfosse presented at the 19th EPFL Library Lunch Talk on the use of open research datasets for innovation policy, with associated materials deposited in Infoscience.
+- **Lab website rename noted:** The EPFL People profile now lists the lab website as `epfl.ch/labs/iipp/` (Innovation and IP Policy), suggesting a possible rebranding or alias alongside the existing `stip/` URL — worth monitoring.
+- **No other materially new developments** beyond those already captured in the Oct 2026 changelog entry.
+
 ### 2026-10-05
 
 - **EPO CodeFest 2026 — 2nd place (Sep 2026):** Prof. de Rassenfosse led the "Red Cube Coders" team (with alumni and an EPO examiner) to second place at the European Patent Office's CodeFest 2026, which challenged teams from 12 countries to build automated patent portfolio evaluation tools. The team developed two novel indicators: a *blocking score* (measuring how strongly a patent constrains subsequent applications, using LLMs) and a *commercialization score* (estimating the probability a patent protects a market-ready product, drawing on EPFL's IPRoduct database). Outputs released on Zenodo.
