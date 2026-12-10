@@ -201,7 +201,7 @@ Martin Odersky leads EPFL's LAMP group, designing Scala 3 with advanced type sys
 Mathias Payer leads the HexHive Laboratory at EPFL, conducting cutting-edge research in systems and software security spanning fuzzing, sanitization, exploit mitigations, firmware rehosting, and blockchain security, with a prolific record at top venues and multiple best-paper awards.
 
 ### [Mats Stensrud](professors/MATS-STENSRUD.md)
-*Chair of Biostatistics (BIOSTAT)* · last updated 2026-10-06 · ✅ reviewed
+*Chair of Biostatistics (BIOSTAT)* · last updated 2026-12-10 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/mats.stensrud) · [epfl.ch](https://www.epfl.ch/labs/biostat/) · [matsjst.github.io](https://matsjst.github.io/) · [github.com/matsjst](https://github.com/matsjst) · [ORCID 0000-0001-9641-1936](https://orcid.org/0000-0001-9641-1936) · [OpenAlex A5074841194](https://openalex.org/A5074841194)
 

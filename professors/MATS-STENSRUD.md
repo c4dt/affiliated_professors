@@ -19,11 +19,22 @@ Mats Stensrud is an Associate Professor of Biostatistics at EPFL developing caus
 - [BIOSTAT Lab – Chair of Biostatistics](https://www.epfl.ch/labs/biostat/)
 - [Personal website (matsjst.github.io)](https://matsjst.github.io/)
 - [EPFL People page](https://people.epfl.ch/mats.stensrud)
-- [Regression by composition (JRSS-B, 2026)](https://doi.org/10.1093/jrsssb/qkag112)
-- [Proximal causal inference for conditional separable effects (JRSS-B, 2026)](https://doi.org/10.1093/jrsssb/qkag051)
+- [Causal Inference from Self-controlled Case Series (arXiv, 2026)](https://doi.org/10.48550/arxiv.2611.03531)
 - [Nonparametric Tests of Treatment Effect Homogeneity (JASA, 2026)](https://doi.org/10.1080/01621459.2026.2670746)
+- [Proximal causal inference for conditional separable effects (JRSS-B, 2026)](https://doi.org/10.1093/jrsssb/qkag051)
 
 ## Changelog
+
+### 2026-12-10
+
+- **New preprints (since last profile, Oct 2026):**
+  - *Causal Inference from Self-controlled Case Series* — arXiv (2026-11-02); extends causal inference methods to the self-controlled case series design.
+  - *Informative inference on the average treatment effect with instrumental variables* — arXiv (2026-10-23).
+  - *Estimand frameworks for causal inference in clinical research and regulatory decision making* — arXiv (2026-10-20); already has 1 citation.
+- **New journal publication:**
+  - *Causal vaccine effects on post-infection outcomes in the naturally infected* — Biometrics (2026-10-07, 2 citations).
+- **Citation upticks** on previously noted papers: *Nonparametric Tests of Treatment Effect Homogeneity* (JASA) now at 8 citations; *Proximal causal inference for conditional separable effects* (JRSS-B) at 9; *The Natural Value of Treatment* (Annual Review) at 10; *Outcomes of Anastrozole, Letrozole, and Exemestane* (JAMA Network Open) now at 12 citations.
+- No changes to lab personnel, awards, or institutional roles since last update.
 
 ### 2026-10-06
 
