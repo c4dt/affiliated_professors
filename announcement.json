@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-10",
-  "slug": "mats-stensrud",
-  "name": "Mats Stensrud",
-  "lab": "Chair of Biostatistics (BIOSTAT)",
-  "one_sentence_summary": "Mats Stensrud is an Associate Professor of Biostatistics at EPFL developing causal and statistical methodology for longitudinal and time-to-event data, with applications in clinical medicine and epidemiology.",
-  "matrix_summary": "Mats Stensrud continues his high publication pace with three new preprints posted since early October 2026 (self-controlled case series causal inference, IV inference, estimand frameworks) and a new Biometrics paper on causal vaccine effects. Citation counts on recent flagship papers are climbing steadily \u2014 routine productive activity, no major announcements.",
-  "significant": false,
-  "profile_path": "professors/MATS-STENSRUD.md"
+  "date": "2026-12-11",
+  "slug": "george-candea",
+  "name": "George Candea",
+  "lab": "Dependable Systems Laboratory (DSLAB)",
+  "one_sentence_summary": "George Candea leads EPFL's Dependable Systems Lab (DSLAB), researching techniques to make performance and energy programmable in computer systems through formal verification, performance interfaces, and efficient OS/network-function design.",
+  "matrix_summary": "DSLAB PhD student Can Cebeci et al. (incl. Candea) posted a notable new preprint: \"A Deeper Look at Depth: Stable Generation Accounting for Quantifier Reasoning\" (arXiv, Sept 2026), tackling SMT solver instability with a new depth-accounting method in Z3 that cuts outcome instability by 94% on the Mariposa benchmark. Also, the SOSP 2024 tpot paper has jumped to 14 citations, up from 4 at the last check.",
+  "significant": true,
+  "profile_path": "professors/GEORGE-CANDEA.md"
 }
