@@ -23,6 +23,26 @@ Jacques Fellay leads the Fellay Lab at EPFL, using large-scale genomics and bioi
 
 ## Changelog
 
+### 2026-12-14
+
+- **New publication – Genetic predisposition to neurocognitive impairment in HIV (Dec 11, 2026):** *Genetic predisposition to self-reported neurocognitive impairment in people with HIV: A longitudinal study, 2013–2024* published in *HIV Medicine* — extends the lab's genomics-of-HIV-comorbidities work to neurological outcomes.
+- **New preprint – EpiHydra epigenetic age estimation (Dec 10, 2026):** *EpiHydra: Robust Multi-Clock Epigenetic Age Estimation via Foundation Model Adaptation* (bioRxiv) — a foundation-model-based tool for epigenetic ageing clocks, complementing the lab's earlier plasma proteomic ageing clock work.
+- **New preprint – Autoimmune disruption of IFN-γ immunity in tuberculosis (Dec 2, 2026):** *Autoimmune disruption of IFN-γ immunity can underlie tuberculosis* (bioRxiv) — connects to the ATLAS cancer/immunosurveillance theme and extends prior TB genetics work.
+- **New preprint – Treatment-associated gene expression remodeling in tuberculosis (Nov 30, 2026):** *Treatment-associated remodeling of gene expression, splicing, and polyadenylation in tuberculosis* (medRxiv).
+- **New preprint – DoAggregate rare-variant pipeline (Nov 3, 2026):** *DoAggregate: a pipeline for aggregation testing for rare-variant on a gene and pathway level* (bioRxiv) — a new bioinformatics tool from the lab.
+- **New publication – Barriers/facilitators of PRS in cardiovascular prevention (Nov 1, 2026):** Systematic review published in *Genetics in Medicine Open* — contributes to the lab's clinical translation of polygenic risk scores.
+- **New publication – "Small" LLMs in the hospital (Sep 9, 2026):** *"Small" Large Language Models in the Hospital: Evaluation Study on Real-World Data in a Resource-Constrained Setting* published in *Journal of Medical Internet Research* (5 citations) — a second AI/clinical paper complementing the HIV LLM benchmarking work.
+- **New publication – HIV-1 transmission trends in Switzerland (Sep 1, 2026):** Published in *The Lancet HIV* (1 citation) — a high-profile epidemiology outlet.
+- **New publication – Viral heritability of neurocognitive performance in HIV (Sep 1, 2026):** Published in *Brain Communications*.
+- **New publication – DPP9 regulatory variants and COVID-19 severity (Jul 2, 2026):** Published in *Genome Medicine* (1 citation).
+- **New publication – PRS modifies cardiovascular risk in obstructive sleep apnea (2026):** Published in *SLEEP Advances*.
+- **New publication – Autoantibodies in WNV encephalitis (2026):** Published in *Journal of Human Immunity* — 40% of WNV encephalitis patients show neutralizing type I IFN autoantibodies.
+- **New publication – Demographic/genetic factors shape antiviral antibody repertoire (2026):** Published in *Nature Immunology* — high-impact co-authorship paper.
+- **New publication – PRS for fractures in HIV (2026):** Published in *PLOS One*.
+- **New publication – Protein QTLs and tuberculosis progression in HIV (2026):** Preprint — pQTL analysis linking immune proteins to TB progression.
+- **New publication – Biologically informed multi-omic comorbidity prediction in HIV (2026):** Preprint.
+- **New publication – Integrase inhibitor switch and cardiovascular risk in HIV (Aug 2026):** Published in *Open Forum Infectious Diseases* (1 citation).
+
 ### 2026-10-08
 
 - **New dataset release – Genome of Switzerland (GoS) Pilot (Sep 28, 2026):** Aggregated allele counts of small variants from 1,000 whole genomes released on Zenodo — a notable national genomics infrastructure milestone contributing to Swiss population-level reference data.

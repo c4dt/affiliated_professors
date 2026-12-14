@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-11",
-  "slug": "george-candea",
-  "name": "George Candea",
-  "lab": "Dependable Systems Laboratory (DSLAB)",
-  "one_sentence_summary": "George Candea leads EPFL's Dependable Systems Lab (DSLAB), researching techniques to make performance and energy programmable in computer systems through formal verification, performance interfaces, and efficient OS/network-function design.",
-  "matrix_summary": "DSLAB PhD student Can Cebeci et al. (incl. Candea) posted a notable new preprint: \"A Deeper Look at Depth: Stable Generation Accounting for Quantifier Reasoning\" (arXiv, Sept 2026), tackling SMT solver instability with a new depth-accounting method in Z3 that cuts outcome instability by 94% on the Mariposa benchmark. Also, the SOSP 2024 tpot paper has jumped to 14 citations, up from 4 at the last check.",
+  "date": "2026-12-14",
+  "slug": "jacques-fellay",
+  "name": "Jacques Fellay",
+  "lab": "Fellay Lab \u2013 Human Genomics of Infection and Immunity (GR-FE)",
+  "one_sentence_summary": "Jacques Fellay leads the Fellay Lab at EPFL, using large-scale genomics and bioinformatics to dissect how human genetic variation shapes immunity and individual outcomes in infectious diseases, with a translational focus on personalized medicine.",
+  "matrix_summary": "The Fellay Lab has had a very productive update period, adding ~15 new publications/preprints since the last changelog. Highlights include a *Lancet HIV* paper on HIV-1 transmission trends in Switzerland, a *Nature Immunology* co-authorship on antiviral antibody repertoires, a foundation-model epigenetic ageing tool (EpiHydra), new TB immunogenomics preprints, and multiple LLM/AI-in-medicine papers \u2014 signalling an expanding scope into AI tools and tuberculosis alongside the core HIV genomics program.",
   "significant": true,
-  "profile_path": "professors/GEORGE-CANDEA.md"
+  "profile_path": "professors/JACQUES-FELLAY.md"
 }
