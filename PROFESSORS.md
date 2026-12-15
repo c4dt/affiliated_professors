@@ -145,7 +145,7 @@ Giovanni De Micheli (Professor Emeritus, LSI/EPFL) pioneers Electronic Design Au
 Jacques Fellay leads the Fellay Lab at EPFL, using large-scale genomics and bioinformatics to dissect how human genetic variation shapes immunity and individual outcomes in infectious diseases, with a translational focus on personalized medicine.
 
 ### [Julien Hugonnier](professors/JULIEN-HUGONNIER.md)
-*Chair SFI-JH* · last updated 2026-10-09 · ✅ reviewed
+*Chair SFI-JH* · last updated 2026-12-15 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/julien.hugonnier) · [epfl.ch](https://www.epfl.ch/labs/sfi-jh/) · [ORCID 0000-0003-1356-5070](https://orcid.org/0000-0003-1356-5070) · [OpenAlex A5002167713](https://openalex.org/A5002167713)
 

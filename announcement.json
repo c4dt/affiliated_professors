@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-14",
-  "slug": "jacques-fellay",
-  "name": "Jacques Fellay",
-  "lab": "Fellay Lab \u2013 Human Genomics of Infection and Immunity (GR-FE)",
-  "one_sentence_summary": "Jacques Fellay leads the Fellay Lab at EPFL, using large-scale genomics and bioinformatics to dissect how human genetic variation shapes immunity and individual outcomes in infectious diseases, with a translational focus on personalized medicine.",
-  "matrix_summary": "The Fellay Lab has had a very productive update period, adding ~15 new publications/preprints since the last changelog. Highlights include a *Lancet HIV* paper on HIV-1 transmission trends in Switzerland, a *Nature Immunology* co-authorship on antiviral antibody repertoires, a foundation-model epigenetic ageing tool (EpiHydra), new TB immunogenomics preprints, and multiple LLM/AI-in-medicine papers \u2014 signalling an expanding scope into AI tools and tuberculosis alongside the core HIV genomics program.",
-  "significant": true,
-  "profile_path": "professors/JACQUES-FELLAY.md"
+  "date": "2026-12-15",
+  "slug": "julien-hugonnier",
+  "name": "Julien Hugonnier",
+  "lab": "Chair SFI-JH",
+  "one_sentence_summary": "Julien Hugonnier is a Full Professor of Finance at EPFL/Swiss Finance Institute whose research spans asset pricing theory, OTC market microstructure, incomplete markets, and financial frictions, with active work on perpetual futures pricing, heterogeneous beliefs, and government debt dynamics.",
+  "matrix_summary": "No material changes detected for Julien Hugonnier since the last update. The profile remains current with ongoing work on perpetual futures pricing, heterogeneous beliefs recovery, and the government debt puzzle.",
+  "significant": false,
+  "profile_path": "professors/JULIEN-HUGONNIER.md"
 }

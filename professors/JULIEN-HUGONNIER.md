@@ -18,10 +18,14 @@ Julien Hugonnier is a Full Professor of Finance at EPFL/Swiss Finance Institute 
 - [EPFL People Page](https://people.epfl.ch/julien.hugonnier)
 - [The Economics of Over-the-Counter Markets (Princeton University Press, 2025)](https://press.princeton.edu/books/hardcover/9780691236285/the-economics-of-over-the-counter-markets)
 - [Perpetual Futures Pricing (Mathematical Finance, 2025)](https://doi.org/10.1111/mafi.70018)
-- [Perpetual Futures Pricing with Stochastic Rates and Clamp (SSRN, 2025)](https://doi.org/10.2139/ssrn.5481866)
+- [Funding Discontinuities and Arbitrage-Free Pricing of Perpetual Futures (SSRN, 2026)](https://doi.org/10.2139/ssrn.7321823)
 - [Admissible Surplus Dynamics and the Government Debt Puzzle (working paper)](https://www.epfl.ch/labs/sfi-jh/wp-content/uploads/2025/10/DebtPuz-102025.pdf)
 
 ## Changelog
+
+### 2026-12-15
+
+- No material new developments detected since the last update (2026-10-09). The lab website and EPFL profile remain consistent with the existing profile. The SSRN preprint "Funding Discontinuities and Arbitrage-Free Pricing of Perpetual Futures" (DOI: 10.2139/ssrn.7321823) and the revised "Perpetual Futures Pricing with Stochastic Rates and Clamp" (DOI: 10.2139/ssrn.5610430) were already noted in the previous changelog. No new working papers, publications, or news items have appeared.
 
 ### 2026-10-09
 
