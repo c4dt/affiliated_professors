@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-15",
-  "slug": "julien-hugonnier",
-  "name": "Julien Hugonnier",
-  "lab": "Chair SFI-JH",
-  "one_sentence_summary": "Julien Hugonnier is a Full Professor of Finance at EPFL/Swiss Finance Institute whose research spans asset pricing theory, OTC market microstructure, incomplete markets, and financial frictions, with active work on perpetual futures pricing, heterogeneous beliefs, and government debt dynamics.",
-  "matrix_summary": "No material changes detected for Julien Hugonnier since the last update. The profile remains current with ongoing work on perpetual futures pricing, heterogeneous beliefs recovery, and the government debt puzzle.",
+  "date": "2026-12-16",
+  "slug": "katerina-argyraki",
+  "name": "Katerina Argyraki",
+  "lab": "Network Architecture Laboratory (NAL)",
+  "one_sentence_summary": "Katerina Argyraki leads EPFL's Network Architecture Lab (NAL), researching network transparency, neutrality inference, Internet latency mapping from gaming footage, and edge caching as unintentional traffic differentiation, while also serving as Associate Dean for Education in the IC School.",
+  "matrix_summary": "No major new developments for Katerina Argyraki's NAL this cycle. Notably, the `tero-source-code` repo saw a push in November 2026, indicating active code development on the Tero Internet latency mapping project \u2014 a detail not previously captured in the profile.",
   "significant": false,
-  "profile_path": "professors/JULIEN-HUGONNIER.md"
+  "profile_path": "professors/KATERINA-ARGYRAKI.md"
 }

@@ -24,6 +24,14 @@ Katerina Argyraki leads EPFL's Network Architecture Lab (NAL), researching netwo
 
 ## Changelog
 
+### 2026-12-16
+
+- **tero-source-code repo newly active**: The `tero-source-code` GitHub repository was pushed on 2026-11-02 — this is a new development not previously noted, suggesting active code work on the Tero Internet latency mapping project.
+- **Advanced-Networking-Labs repo updated again**: Last pushed 2026-11-25, confirming continued active use for the current semester's coursework (previously noted as pushed 2026-10-08).
+- **NINeS 2026 volume now has its first citation** (cited_by_count: 1 as of this update), up from 0 when first tracked.
+- No new research papers beyond previously tracked works have appeared in recent publications.
+- Current PhD students remain: Mahdi Hosseini, Eric Jollès, Lisa Suzuki — no new additions or departures since last update.
+
 ### 2026-10-12
 
 - **Advanced-Networking-Labs repo updated again**: GitHub repo pushed on 2026-10-08, confirming continued active use for the current semester's coursework (previously noted as last pushed 2026-07-28).
