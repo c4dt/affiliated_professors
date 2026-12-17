@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-16",
-  "slug": "katerina-argyraki",
-  "name": "Katerina Argyraki",
-  "lab": "Network Architecture Laboratory (NAL)",
-  "one_sentence_summary": "Katerina Argyraki leads EPFL's Network Architecture Lab (NAL), researching network transparency, neutrality inference, Internet latency mapping from gaming footage, and edge caching as unintentional traffic differentiation, while also serving as Associate Dean for Education in the IC School.",
-  "matrix_summary": "No major new developments for Katerina Argyraki's NAL this cycle. Notably, the `tero-source-code` repo saw a push in November 2026, indicating active code development on the Tero Internet latency mapping project \u2014 a detail not previously captured in the profile.",
-  "significant": false,
-  "profile_path": "professors/KATERINA-ARGYRAKI.md"
+  "date": "2026-12-17",
+  "slug": "marcel-salathe",
+  "name": "Marcel Salath\u00e9",
+  "lab": "Digital Epidemiology Lab (SALATHELAB)",
+  "one_sentence_summary": "Marcel Salath\u00e9 leads EPFL's Digital Epidemiology Lab, applying AI and mobile technologies to large-scale digital health cohorts (Food & You) with a focus on nutrition, glycemic response, gut microbiome, and circadian metabolism.",
+  "matrix_summary": "Marcel Salath\u00e9's lab has a new Frontiers in Nutrition paper on daily HEI-2020 diet quality scoring (published Dec 2026, previously a preprint), a new medRxiv preprint on early time-restricted eating reducing fat mass in morning chronotypes, and a fresh GitHub repo suggesting an upcoming paper on food-group\u2013microbiome associations. The Nature Communications gut microbiome paper has also surged to 40 citations.",
+  "significant": true,
+  "profile_path": "professors/MARCEL-SALATHE.md"
 }
