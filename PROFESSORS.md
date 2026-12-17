@@ -166,11 +166,11 @@ Katerina Argyraki leads EPFL's Network Architecture Lab (NAL), researching netwo
 Ken Holstein is a Tenure Track Assistant Professor at EPFL directing the CoALA Lab, researching human-AI complementarity, participatory AI design, and AI augmentation of human expertise across HCI, learning sciences, and responsible AI.
 
 ### [Marcel Salathé](professors/MARCEL-SALATHE.md)
-*Digital Epidemiology Lab (SALATHELAB)* · last updated 2026-10-13 · ✅ reviewed
+*Digital Epidemiology Lab (SALATHELAB)* · last updated 2026-12-17 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/marcel.salathe) · [digitalepidemiologylab.org](https://www.digitalepidemiologylab.org/) · [github.com/digitalepidemiologylab](https://github.com/digitalepidemiologylab) · [ORCID 0000-0002-5079-7797](https://orcid.org/0000-0002-5079-7797) · [OpenAlex A5010649096](https://openalex.org/A5010649096)
 
-Marcel Salathé leads the Digital Epidemiology Lab at EPFL, applying AI and mobile technologies to digital health cohorts, with a growing focus on meal timing, glycemic response, night shift metabolism, and gut microbiome research using the Food & You cohort.
+Marcel Salathé leads EPFL's Digital Epidemiology Lab, applying AI and mobile technologies to large-scale digital health cohorts (Food & You) with a focus on nutrition, glycemic response, gut microbiome, and circadian metabolism.
 
 ### [Mario Paolone](professors/MARIO-PAOLONE.md)
 *Distributed Electrical Systems Laboratory (DESL)* · last updated 2026-10-14 · ✅ reviewed

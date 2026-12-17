@@ -11,18 +11,27 @@
 **ORCID:** [0000-0002-5079-7797](https://orcid.org/0000-0002-5079-7797)  
 **OpenAlex:** [A5010649096](https://openalex.org/A5010649096)  
 
-Marcel Salathé leads the Digital Epidemiology Lab at EPFL, applying AI and mobile technologies to digital health cohorts, with a growing focus on meal timing, glycemic response, night shift metabolism, and gut microbiome research using the Food & You cohort.
+Marcel Salathé leads EPFL's Digital Epidemiology Lab, applying AI and mobile technologies to large-scale digital health cohorts (Food & You) with a focus on nutrition, glycemic response, gut microbiome, and circadian metabolism.
 
 ## Key research
 
 - [Digital Epidemiology Lab](https://www.digitalepidemiologylab.org/)
 - [EPFL People Page](https://people.epfl.ch/marcel.salathe)
 - [GitHub: digitalepidemiologylab](https://github.com/digitalepidemiologylab)
-- [Communications Health: Meal timing & glucose response (Oct 2026)](https://doi.org/10.1038/s44528-026-00033-2)
-- [Nature Communications: Dietary regularity & gut microbiome diversity (2025)](https://doi.org/10.1038/s41467-025-63799-z)
-- [GitHub: covid-twitter-bert (183 stars)](https://github.com/digitalepidemiologylab/covid-twitter-bert)
+- [Frontiers in Nutrition: Daily HEI-2020 Scoring (Dec 2026)](https://doi.org/10.3389/fnut.2026.1964115)
+- [Nature Communications: Dietary regularity & gut microbiome diversity (2025, 40 citations)](https://doi.org/10.1038/s41467-025-63799-z)
+- [GitHub: food-group-microbiome-associations-public (Dec 2026)](https://github.com/digitalepidemiologylab/food-group-microbiome-associations-public)
 
 ## Changelog
+
+### 2026-12-17
+
+- **New Frontiers in Nutrition paper (Dec 2026):** "Daily Healthy Eating Index (HEI-2020) scoring reveals diet quality patterns masked by aggregation" published in *Frontiers in Nutrition* (2026-12-02) — this previously circulated as a June 2026 medRxiv preprint and has now been formally published.
+- **New medRxiv preprint (Nov 2026):** "Early Time-Restricted Eating Reduces Fat Mass In Morning Chronotype Adults With Overweight/Obesity" (posted 2026-11-19) — extends the lab's time-restricted eating and circadian nutrition research thread; not previously captured.
+- **New GitHub repo (Dec 2026):** `food-group-microbiome-associations-public` pushed 2026-12-12, containing analysis code for a paper on "Food-specific associations with the gut microbiome depend on consumption frequency and amount" (Food & You cohort) — a new paper/preprint not yet listed in ORCID publications.
+- **Nature Communications citation count:** Dietary regularity & gut microbiome paper now at 40 citations (up from 23 at last profile update).
+- **Personalized glucose prediction paper (June 2025):** "Personalized glucose prediction using in situ data only" in *Frontiers in Nutrition* now has 18 citations — not previously logged in the profile.
+- No other materially new developments beyond those already captured in the 2026-10-13 profile update.
 
 ### 2026-10-13
 
