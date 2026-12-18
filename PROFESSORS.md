@@ -173,11 +173,11 @@ Ken Holstein is a Tenure Track Assistant Professor at EPFL directing the CoALA L
 Marcel Salathé leads EPFL's Digital Epidemiology Lab, applying AI and mobile technologies to large-scale digital health cohorts (Food & You) with a focus on nutrition, glycemic response, gut microbiome, and circadian metabolism.
 
 ### [Mario Paolone](professors/MARIO-PAOLONE.md)
-*Distributed Electrical Systems Laboratory (DESL)* · last updated 2026-10-14 · ✅ reviewed
+*Distributed Electrical Systems Laboratory (DESL)* · last updated 2026-12-18 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/mario.paolone) · [desl-pwrs.epfl.ch](https://desl-pwrs.epfl.ch/) · [ORCID 0000-0001-7073-9036](https://orcid.org/0000-0001-7073-9036) · [OpenAlex A5050504092](https://openalex.org/A5050504092)
 
-Mario Paolone leads EPFL's Distributed Electrical Systems Laboratory (DESL), advancing smart grid technologies including PMU-based monitoring, optimal planning of distributed energy resources, EV integration, carbon flow tracing, battery systems, and multi-energy co-planning toward net-zero.
+Mario Paolone leads EPFL's DESL, advancing smart grid technologies including PMU-based monitoring, optimal planning of distributed energy resources, EV integration, battery systems, stochastic OPF, TSO-DSO coordination, and data-center energy flexibility toward net-zero power systems.
 
 ### [Martin Jaggi](professors/MARTIN-JAGGI.md)
 *Machine Learning and Optimization Laboratory (MLO)* · last updated 2026-10-15 · ✅ reviewed
