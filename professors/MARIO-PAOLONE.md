@@ -10,7 +10,7 @@
 **ORCID:** [0000-0001-7073-9036](https://orcid.org/0000-0001-7073-9036)  
 **OpenAlex:** [A5050504092](https://openalex.org/A5050504092)  
 
-Mario Paolone leads EPFL's Distributed Electrical Systems Laboratory (DESL), advancing smart grid technologies including PMU-based monitoring, optimal planning of distributed energy resources, EV integration, carbon flow tracing, battery systems, and multi-energy co-planning toward net-zero.
+Mario Paolone leads EPFL's DESL, advancing smart grid technologies including PMU-based monitoring, optimal planning of distributed energy resources, EV integration, battery systems, stochastic OPF, TSO-DSO coordination, and data-center energy flexibility toward net-zero power systems.
 
 ## Key research
 
@@ -22,6 +22,16 @@ Mario Paolone leads EPFL's Distributed Electrical Systems Laboratory (DESL), adv
 - [Google Scholar – Mario Paolone](https://scholar.google.com/citations?user=iJ5dtDkAAAAJ)
 
 ## Changelog
+
+### 2026-12-18
+
+- **New journal paper – Sustainable data centers (Applied Energy)**: "Real-time control of sustainable data centers: A two-layer model predictive control framework with workload flexibility and heat recovery" published in *Applied Energy* (Nov 18, 2026) — the arXiv preprint previously noted has now been accepted and published in a high-impact journal.
+- **New preprint – TSO-DSO flexibility regions**: "Explicit Convex Inner Approximation of TSO-DSO Flexibility Regions via Exact Second-order Cone Relaxation in Radial Networks" (arXiv, Oct 20, 2026) — a new contribution to TSO-DSO coordination not previously noted.
+- **New conference paper – Polynomial chaos for ancillary services**: "Polynomial Chaos with Dependent Random Variables for Ancillary Services Procurement" published at *PMAPS 2026* (Sep 2026) — conference version of the stochastic power reserve line of work.
+- **New journal paper – Game-theoretic EV charging control**: "A Game-Theoretic Decentralized Real-Time Control of Electric Vehicle Charging Stations" published in *IEEE Transactions on Smart Grid* (2026) — previously tracked as an arXiv preprint, now confirmed in journal.
+- **New PhD completion – Matthieu Jacobs (2026)** and **Vladimir Sovljanski (2026)** added to past EPFL PhD students list since the last profile update.
+- No new lab news items on the DESL website beyond previously noted EPFLoop and ABB Award entries; no new GitHub repositories detected.
+- Publication pace continues at high volume; no single breakthrough paper stands out above sustained broad output.
 
 ### 2026-10-14
 

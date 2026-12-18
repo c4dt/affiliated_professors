@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-17",
-  "slug": "marcel-salathe",
-  "name": "Marcel Salath\u00e9",
-  "lab": "Digital Epidemiology Lab (SALATHELAB)",
-  "one_sentence_summary": "Marcel Salath\u00e9 leads EPFL's Digital Epidemiology Lab, applying AI and mobile technologies to large-scale digital health cohorts (Food & You) with a focus on nutrition, glycemic response, gut microbiome, and circadian metabolism.",
-  "matrix_summary": "Marcel Salath\u00e9's lab has a new Frontiers in Nutrition paper on daily HEI-2020 diet quality scoring (published Dec 2026, previously a preprint), a new medRxiv preprint on early time-restricted eating reducing fat mass in morning chronotypes, and a fresh GitHub repo suggesting an upcoming paper on food-group\u2013microbiome associations. The Nature Communications gut microbiome paper has also surged to 40 citations.",
-  "significant": true,
-  "profile_path": "professors/MARCEL-SALATHE.md"
+  "date": "2026-12-18",
+  "slug": "mario-paolone",
+  "name": "Mario Paolone",
+  "lab": "Distributed Electrical Systems Laboratory (DESL)",
+  "one_sentence_summary": "Mario Paolone leads EPFL's DESL, advancing smart grid technologies including PMU-based monitoring, optimal planning of distributed energy resources, EV integration, battery systems, stochastic OPF, TSO-DSO coordination, and data-center energy flexibility toward net-zero power systems.",
+  "matrix_summary": "Mario Paolone's DESL continues its high publication pace. The most notable update is the journal acceptance of the data-center MPC framework paper in *Applied Energy*, plus a new preprint on TSO-DSO convex flexibility regions and two further PhD completions (Jacobs and Sovljanski, 2026). No major announcements or breakthroughs beyond routine research activity.",
+  "significant": false,
+  "profile_path": "professors/MARIO-PAOLONE.md"
 }
