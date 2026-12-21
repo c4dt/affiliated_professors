@@ -11,18 +11,34 @@
 **ORCID:** [0000-0003-1579-5558](https://orcid.org/0000-0003-1579-5558)  
 **OpenAlex:** [A5073756389](https://openalex.org/A5073756389)  
 
-Martin Jaggi leads EPFL's MLO lab, focusing on scalable ML optimization, federated/distributed learning, and open LLM training — including the Apertus multilingual LLM family, hallucination benchmarking, and LLM pretraining data selection.
+Martin Jaggi leads EPFL's MLO lab, working on scalable ML optimization, federated/distributed learning, and open LLM development — most recently extending the Apertus family to multimodal reasoning (Apertus 1.5) and introducing online data selection (DAiSy) and search-native pretraining.
 
 ## Key research
 
 - [MLO Lab Website](https://mlo.epfl.ch/)
 - [epfml GitHub Organization](https://github.com/epfml)
-- [Apertus — Fully Open LLM (Swiss AI)](https://www.swiss-ai.org/apertus)
+- [Apertus 1.5: From Open Text Models to Open Multimodal Reasoners (arXiv:2610.15542)](https://arxiv.org/abs/2610.15542)
 - [HalluHard: Hard Multi-Turn Hallucination Benchmark](https://github.com/epfml/halluhard)
-- [Apertus at ACL 2026 (cited 16×)](https://doi.org/10.18653/v1/2026.acl-long.2172)
-- [Benchmarking Optimizers for LLM Pretraining (arXiv)](https://arxiv.org/abs/2509.01440)
+- [DISCO Collaborative Learning Platform](https://github.com/epfml/disco)
+- [LLM Optimizer Benchmark (NeurIPS 2026)](https://github.com/epfml/llm-optimizer-benchmark)
 
 ## Changelog
+
+### 2026-12-21
+
+- **Apertus 1.5 — multimodal extension (Oct 2026, arXiv:2610.15542):** Major new release extending Apertus text models to multimodal reasoning. Continued pretraining on 4T additional tokens (8B) / 2T tokens (70B) adds image and audio understanding and extends context window 4× to 262K tokens. Among fully open models, the 8B leads on knowledge, instruction-following, and cultural benchmarks. Thinking mode (via chat-template flag) boosts mathematical reasoning up to 20 points. Full weights, data, and training recipes released under permissive licenses.
+- **DAiSy: Online Data Selection (Nov 2026, arXiv:2611.32294):** New preprint on adaptive utility estimation for LLM pretraining data selection — extends the lab's data-curriculum thread with an online approach.
+- **Search-Native Pretraining (Nov 2026, arXiv:2611.26809):** New preprint "Search From the Start: Search-Native Pretraining for Language Models" — a novel direction integrating search into pretraining.
+- **DETER (Nov 2026, arXiv:2611.15479):** New preprint on suppression during pretraining for tamper resistance — extends safety/security angle of LLM training research.
+- **SONAR benchmark (May 2026, Zenodo):** New benchmark for topology and collaboration in decentralized learning, extending the DISCO/federated learning thread.
+- **"Improving Neural Network Training by Decoupling Magnitude and Direction" (arXiv:2606.25971):** Published in Transactions on Machine Learning Research (Dec 2026); 9 citations.
+- **"Stochastic Difference-of-Convex Optimization with Momentum":** Published in Transactions on Machine Learning Research (Oct 2026); 3 citations.
+- **"A New First-Order Meta-Learning Algorithm with Convergence Guarantees":** Published in Transactions on Machine Learning Research (Jul 2026); 14 citations.
+- **"Weight Decay may matter more than muP for LR Transfer" (ICLR 2026):** Now at 24 citations — most-cited recent optimization paper from the lab.
+- **DISCO repo:** Now at 195 stars (up from 190); last push Dec 2026 — still actively maintained.
+- **ML_course:** Updated to Fall 2026 edition, now at 2115 stars (up from 2088).
+- **llm-optimizer-benchmark:** Now at 63 stars (up from prior count); description updated to include NeurIPS 2026 acceptance.
+- **LLM Optimizer Benchmark accepted at NeurIPS 2026** (repo description updated), in addition to previous EurIPS 2025 presentation.
 
 ### 2026-10-15
 
