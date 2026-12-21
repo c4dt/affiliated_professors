@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-18",
-  "slug": "mario-paolone",
-  "name": "Mario Paolone",
-  "lab": "Distributed Electrical Systems Laboratory (DESL)",
-  "one_sentence_summary": "Mario Paolone leads EPFL's DESL, advancing smart grid technologies including PMU-based monitoring, optimal planning of distributed energy resources, EV integration, battery systems, stochastic OPF, TSO-DSO coordination, and data-center energy flexibility toward net-zero power systems.",
-  "matrix_summary": "Mario Paolone's DESL continues its high publication pace. The most notable update is the journal acceptance of the data-center MPC framework paper in *Applied Energy*, plus a new preprint on TSO-DSO convex flexibility regions and two further PhD completions (Jacobs and Sovljanski, 2026). No major announcements or breakthroughs beyond routine research activity.",
-  "significant": false,
-  "profile_path": "professors/MARIO-PAOLONE.md"
+  "date": "2026-12-21",
+  "slug": "martin-jaggi",
+  "name": "Martin Jaggi",
+  "lab": "Machine Learning and Optimization Laboratory (MLO)",
+  "one_sentence_summary": "Martin Jaggi leads EPFL's MLO lab, working on scalable ML optimization, federated/distributed learning, and open LLM development \u2014 most recently extending the Apertus family to multimodal reasoning (Apertus 1.5) and introducing online data selection (DAiSy) and search-native pretraining.",
+  "matrix_summary": "**Apertus 1.5** just dropped (arXiv:2610.15542): MLO's fully open LLM family now extends to **multimodal reasoning** \u2014 adding image & audio understanding plus a 262K-token context window via continued pretraining, with thinking mode boosting math by up to 20 points. Also new: **DAiSy** (online data selection), **Search-Native Pretraining**, and confirmation that the LLM Optimizer Benchmark was accepted at **NeurIPS 2026**.",
+  "significant": true,
+  "profile_path": "professors/MARTIN-JAGGI.md"
 }

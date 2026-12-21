@@ -180,11 +180,11 @@ Marcel Salathé leads EPFL's Digital Epidemiology Lab, applying AI and mobile te
 Mario Paolone leads EPFL's DESL, advancing smart grid technologies including PMU-based monitoring, optimal planning of distributed energy resources, EV integration, battery systems, stochastic OPF, TSO-DSO coordination, and data-center energy flexibility toward net-zero power systems.
 
 ### [Martin Jaggi](professors/MARTIN-JAGGI.md)
-*Machine Learning and Optimization Laboratory (MLO)* · last updated 2026-10-15 · ✅ reviewed
+*Machine Learning and Optimization Laboratory (MLO)* · last updated 2026-12-21 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/martin.jaggi) · [mlo.epfl.ch](https://mlo.epfl.ch/) · [github.com/epfml](https://github.com/epfml) · [ORCID 0000-0003-1579-5558](https://orcid.org/0000-0003-1579-5558) · [OpenAlex A5073756389](https://openalex.org/A5073756389)
 
-Martin Jaggi leads EPFL's MLO lab, focusing on scalable ML optimization, federated/distributed learning, and open LLM training — including the Apertus multilingual LLM family, hallucination benchmarking, and LLM pretraining data selection.
+Martin Jaggi leads EPFL's MLO lab, working on scalable ML optimization, federated/distributed learning, and open LLM development — most recently extending the Apertus family to multimodal reasoning (Apertus 1.5) and introducing online data selection (DAiSy) and search-native pretraining.
 
 ### [Martin Odersky](professors/MARTIN-ODERSKY.md)
 *Programming Methods Laboratory (LAMP)* · last updated 2026-10-16 · ✅ reviewed
