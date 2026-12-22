@@ -24,6 +24,15 @@ Martin Odersky leads EPFL's LAMP group, designing Scala 3 with advanced type sys
 
 ## Changelog
 
+### 2026-12-22
+
+- **TACIT** now at **160 stars** (up from 114 in Oct 2026), a significant jump indicating continued community momentum around capability-tracked agent safety.
+- **atc** ("A Safe Agent With Tracked Capabilities") now at **60 stars** (up from 23 in Oct 2026) and actively pushed Dec 2026 — strong growth for a newer repo.
+- **gears** at 306 stars (marginal increase from 305); actively pushed Dec 2026.
+- **scala3-benchmarks-data** and **scala3-benchmarks** continue active development (pushed Dec 2026).
+- No new papers or preprints detected beyond those already tracked in the Oct 2026 changelog entry.
+- Publication citation counts are rising: "Securing Agents With Tracked Capabilities" (CAIS 2026) now has **39 citations**, "Capturing Types" (TOPLAS 2023) has **40 citations**, confirming sustained impact of the capture-checking research strand.
+
 ### 2026-10-16
 
 - **New paper published — "First-Class Refinement Types for Scala"** (PACMPL, Oct 2026, OOPSLA): The full paper (doi:10.1145/3839541) is now formally published in PACMPL — previously only the artifact was tracked.
