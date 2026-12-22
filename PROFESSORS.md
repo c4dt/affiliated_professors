@@ -187,7 +187,7 @@ Mario Paolone leads EPFL's DESL, advancing smart grid technologies including PMU
 Martin Jaggi leads EPFL's MLO lab, working on scalable ML optimization, federated/distributed learning, and open LLM development — most recently extending the Apertus family to multimodal reasoning (Apertus 1.5) and introducing online data selection (DAiSy) and search-native pretraining.
 
 ### [Martin Odersky](professors/MARTIN-ODERSKY.md)
-*Programming Methods Laboratory (LAMP)* · last updated 2026-10-16 · ✅ reviewed
+*Programming Methods Laboratory (LAMP)* · last updated 2026-12-22 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/martin.odersky) · [lamp.epfl.ch](https://lamp.epfl.ch/) · [github.com/lampepfl](https://github.com/lampepfl) · [ORCID 0009-0005-3923-8993](https://orcid.org/0009-0005-3923-8993) · [OpenAlex A5085410724](https://openalex.org/A5085410724)
 

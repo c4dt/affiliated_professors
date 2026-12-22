@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-21",
-  "slug": "martin-jaggi",
-  "name": "Martin Jaggi",
-  "lab": "Machine Learning and Optimization Laboratory (MLO)",
-  "one_sentence_summary": "Martin Jaggi leads EPFL's MLO lab, working on scalable ML optimization, federated/distributed learning, and open LLM development \u2014 most recently extending the Apertus family to multimodal reasoning (Apertus 1.5) and introducing online data selection (DAiSy) and search-native pretraining.",
-  "matrix_summary": "**Apertus 1.5** just dropped (arXiv:2610.15542): MLO's fully open LLM family now extends to **multimodal reasoning** \u2014 adding image & audio understanding plus a 262K-token context window via continued pretraining, with thinking mode boosting math by up to 20 points. Also new: **DAiSy** (online data selection), **Search-Native Pretraining**, and confirmation that the LLM Optimizer Benchmark was accepted at **NeurIPS 2026**.",
+  "date": "2026-12-22",
+  "slug": "martin-odersky",
+  "name": "Martin Odersky",
+  "lab": "Programming Methods Laboratory (LAMP)",
+  "one_sentence_summary": "Martin Odersky leads EPFL's LAMP group, designing Scala 3 with advanced type systems \u2014 especially capability/capture checking, substructural types, and first-class refinements \u2014 and applying them to AI agent safety and safe concurrency.",
+  "matrix_summary": "TACIT (Tracked Agent Capabilities In Types) has surged to 160 stars (up from 114 in October), and the newer `atc` repo has grown to 60 stars \u2014 both reflecting strong community uptake of LAMP's capability-tracked AI agent safety work. No new papers since October, but citation counts for the CAIS 2026 and TOPLAS 2023 papers continue to climb.",
   "significant": true,
-  "profile_path": "professors/MARTIN-JAGGI.md"
+  "profile_path": "professors/MARTIN-ODERSKY.md"
 }
