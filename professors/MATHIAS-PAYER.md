@@ -19,10 +19,26 @@ Mathias Payer leads the HexHive Laboratory at EPFL, conducting cutting-edge rese
 - [HexHive GitHub Organization](https://github.com/HexHive)
 - [HexHive Publications](https://hexhive.epfl.ch/publications/)
 - [liberator – Automated Fuzz Driver Generation (FSE'25)](https://github.com/HexHive/liberator)
-- [Magma – Ground-Truth Fuzzing Benchmark](https://github.com/HexHive/magma)
-- [SDP – New Active Repo (C)](https://github.com/HexHive/SDP)
+- [magma – Ground-Truth Fuzzing Benchmark](https://github.com/HexHive/magma)
+- [SDP – Sensitive Data Protection (Oakland'27)](https://github.com/HexHive/SDP)
 
 ## Changelog
+
+### 2026-12-23
+
+- **Four papers accepted at NDSS'27:**
+  - *"Oversharing: Exposing Double Fetch Vulnerabilities in Trusted Applications"* (Philipp Mao, Yiwen Xu, Marcel Busch, Mathias Payer) — uses `taemu` artifact.
+  - *"Forgotten Libraries: Assessing Systemic Android Insecurity"* (Luca Di Bartolomeo, Philipp Mao, Mathias Payer) — artifact in new `forgotten-libraries-ae` and `acid` repos.
+  - *"All You Wanted to Know About Scripting Language Fuzzing But Were Afraid to Ask"* (Chibin Zhang, Qinying Wang, Mathias Payer).
+  - (Plus EoSS at ASPLOS'27, co-authored with Payer, on exploring NVIDIA's ISA — already indexed in ORCID.)
+- **New paper at Oakland'27:** *"SDP: Sensitive Data Protection"* (Zhiyao Feng, Anjo Vahldiek-Oberwagner, Hans Liljestrand, Atri Bhattacharyya, Thomas Bourgeat, Mathias Payer) — now revealed as the purpose of the previously mysterious `SDP` GitHub repo (C, pushed 2026-10-17).
+- **New GitHub repos:**
+  - `basescope-ae` (Python, pushed 2026-12-17) — most recently active repo; no description yet, likely a new artifact.
+  - `acid` (C++, pushed 2026-11-18) — public repo for the "Forgotten Libraries" paper.
+  - `forgotten-libraries-ae` (pushed 2026-11-09) — artifact evaluation PDF for "Forgotten Libraries".
+- **Two alumni newly listed as graduated:** Luca Di Bartolomeo (EPFL PhD spring '26) and Florian Hofhammer (EPFL PhD fall '26, joining as Asst. Prof. at University of Twente); Post Doc Qiang Liu (spring '23 to fall '26) now departed, joining as Asst. Prof. at GBU.
+- **`taemu` gained stars:** now 22★ (up from 16★ in prior profile), reflecting continued interest in TrustZone emulation; `magma` now 349★ (up from 345★); `Grape` now 20★ (up from 17★); `artow-artifact` now 15★.
+- **`basescope-ae`** is the most recently active repo — purpose unclear; name suggests a baseband scope/analysis tool, possibly related to the UNISOC baseband paper.
 
 ### 2026-10-19
 
