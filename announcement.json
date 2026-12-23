@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
-  "slug": "martin-odersky",
-  "name": "Martin Odersky",
-  "lab": "Programming Methods Laboratory (LAMP)",
-  "one_sentence_summary": "Martin Odersky leads EPFL's LAMP group, designing Scala 3 with advanced type systems \u2014 especially capability/capture checking, substructural types, and first-class refinements \u2014 and applying them to AI agent safety and safe concurrency.",
-  "matrix_summary": "TACIT (Tracked Agent Capabilities In Types) has surged to 160 stars (up from 114 in October), and the newer `atc` repo has grown to 60 stars \u2014 both reflecting strong community uptake of LAMP's capability-tracked AI agent safety work. No new papers since October, but citation counts for the CAIS 2026 and TOPLAS 2023 papers continue to climb.",
+  "date": "2026-12-23",
+  "slug": "mathias-payer",
+  "name": "Mathias Payer",
+  "lab": "HexHive Laboratory (HEXHIVE)",
+  "one_sentence_summary": "Mathias Payer leads the HexHive Laboratory at EPFL, conducting cutting-edge research in systems and software security spanning fuzzing, sanitization, exploit mitigations, firmware rehosting, and blockchain security, with a prolific record at top venues and multiple best-paper awards.",
+  "matrix_summary": "HexHive has a strong NDSS'27 showing with **four papers** accepted (scripting language fuzzing, Android library security, double-fetch TA bugs, plus EoSS on NVIDIA ISA at ASPLOS'27), and the previously mysterious `SDP` repo is now revealed as the artifact for a new **Oakland'27 paper on Sensitive Data Protection**. Two PhD graduates (Luca Di Bartolomeo, Florian Hofhammer) and Post Doc Qiang Liu have now departed for faculty positions, and a new `basescope-ae` artifact repo appeared on Dec 17.",
   "significant": true,
-  "profile_path": "professors/MARTIN-ODERSKY.md"
+  "profile_path": "professors/MATHIAS-PAYER.md"
 }

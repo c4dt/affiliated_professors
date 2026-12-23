@@ -194,7 +194,7 @@ Martin Jaggi leads EPFL's MLO lab, working on scalable ML optimization, federate
 Martin Odersky leads EPFL's LAMP group, designing Scala 3 with advanced type systems — especially capability/capture checking, substructural types, and first-class refinements — and applying them to AI agent safety and safe concurrency.
 
 ### [Mathias Payer](professors/MATHIAS-PAYER.md)
-*HexHive Laboratory (HEXHIVE)* · last updated 2026-10-19 · ✅ reviewed
+*HexHive Laboratory (HEXHIVE)* · last updated 2026-12-23 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/mathias.payer) · [hexhive.epfl.ch](https://hexhive.epfl.ch/) · [github.com/HexHive](https://github.com/HexHive) · [ORCID 0000-0001-5054-7547](https://orcid.org/0000-0001-5054-7547) · [OpenAlex A5065116578](https://openalex.org/A5065116578)
 
