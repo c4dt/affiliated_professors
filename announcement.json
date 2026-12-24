@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-23",
-  "slug": "mathias-payer",
-  "name": "Mathias Payer",
-  "lab": "HexHive Laboratory (HEXHIVE)",
-  "one_sentence_summary": "Mathias Payer leads the HexHive Laboratory at EPFL, conducting cutting-edge research in systems and software security spanning fuzzing, sanitization, exploit mitigations, firmware rehosting, and blockchain security, with a prolific record at top venues and multiple best-paper awards.",
-  "matrix_summary": "HexHive has a strong NDSS'27 showing with **four papers** accepted (scripting language fuzzing, Android library security, double-fetch TA bugs, plus EoSS on NVIDIA ISA at ASPLOS'27), and the previously mysterious `SDP` repo is now revealed as the artifact for a new **Oakland'27 paper on Sensitive Data Protection**. Two PhD graduates (Luca Di Bartolomeo, Florian Hofhammer) and Post Doc Qiang Liu have now departed for faculty positions, and a new `basescope-ae` artifact repo appeared on Dec 17.",
+  "date": "2026-12-24",
+  "slug": "matthias-grossglauser",
+  "name": "Matthias Grossglauser",
+  "lab": "Information and Network Dynamics Laboratory (INDY)",
+  "one_sentence_summary": "Matthias Grossglauser leads EPFL's INDY Lab, researching machine learning, stochastic networks, and discrete choice models with applications in reinforcement learning, LLM alignment, causal inference, graph clustering, and recommender systems.",
+  "matrix_summary": "Two previously untracked INDY Lab papers have surfaced: a **new ICML 2025 paper** on provably efficient recommender systems from pairwise comparison data (Sankagiri, Etesami, Grossglauser), and a **May 2026 arXiv preprint** on probe-free causal intervention in LLMs (HDMI/LA-HDMI), deepening the lab's growing LLM/causal-AI research thread. A further Nov 2025 preprint extends hierarchical clustering theory beyond binary trees.",
   "significant": true,
-  "profile_path": "professors/MATHIAS-PAYER.md"
+  "profile_path": "professors/MATTHIAS-GROSSGLAUSER.md"
 }
