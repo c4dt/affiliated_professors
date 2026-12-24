@@ -10,18 +10,28 @@
 **ORCID:** [0000-0002-3031-1438](https://orcid.org/0000-0002-3031-1438)  
 **OpenAlex:** [A5014508720](https://openalex.org/A5014508720)  
 
-Matthias Grossglauser leads EPFL's INDY Lab, researching machine learning, stochastic networks, and discrete choice models with applications in reinforcement learning, LLM alignment, network science, graph mining, and recommender systems.
+Matthias Grossglauser leads EPFL's INDY Lab, researching machine learning, stochastic networks, and discrete choice models with applications in reinforcement learning, LLM alignment, causal inference, graph clustering, and recommender systems.
 
 ## Key research
 
 - [INDY Lab website](https://indy.epfl.ch/)
 - [Grossglauser personal page](https://indy.epfl.ch/grossglauser/)
 - [EPFL people page](https://people.epfl.ch/matthias.grossglauser)
-- [arXiv: Uncertainty-Normalized Margins for DPO (Sep 2026)](https://arxiv.org/abs/2609.38647)
-- [arXiv: Hierarchical Clustering — Richness, Consistency, Scale Invariance (Sep 2026)](https://arxiv.org/abs/2609.11173)
-- [NeurIPS 2025: Optimal Graph Clustering without Edge Density Signals](https://indy.epfl.ch/publication/infoscience/4027491887)
+- [arXiv: Inference Time Causal Probing in LLMs (May 2026)](https://arxiv.org/abs/2605.07631)
+- [arXiv: Recommendations with Sparse Comparison Data — ICML 2025](https://arxiv.org/abs/2502.20033)
+- [arXiv: Hierarchical Linkage Clustering Beyond Binary Trees (Nov 2025)](https://arxiv.org/abs/2511.18056)
 
 ## Changelog
+
+### 2026-12-24
+
+### 2026-11-XX
+
+- **New arXiv preprint (May 2026)**: "Inference Time Causal Probing in LLMs" (Khorasani, Salehkaleybar, Kiyavash, Grossglauser) — proposes HDMI (Hidden-state Driven Margin Intervention), a probe-free, gradient-based technique for steering LLM hidden states without auxiliary classifiers; a lookahead variant (LA-HDMI) supports text editing. Outperforms prior causal probing methods on LGD and CausalGym benchmarks with Llama-3 and Pythia. This extends the lab's growing LLM/causal-AI thread.
+- **New ICML 2025 paper (newly surfaced)**: "Recommendations with Sparse Comparison Data: Provably Fast Convergence for Nonconvex Matrix Factorization" (Sankagiri, Etesami, Grossglauser) — proves exponential convergence of gradient methods for recommender systems learning from pairwise comparisons in a sparse data regime; accepted ICML 2025.
+- **New arXiv preprint (Nov 2025)**: "Hierarchical Linkage Clustering Beyond Binary Trees and Ultrametrics" (Kuroda et al.) — extends hierarchical linkage clustering theory beyond the standard ultrametric / binary-tree setting; not previously noted in profile.
+- **UAI 2025 paper confirmed**: "Measuring IIA Violations in Similarity Choices with Bayesian Models" is confirmed as a UAI 2025 paper (not just arXiv), published 2025-07-11.
+- All previously noted papers remain current; no retractions or updates noted.
 
 ### 2026-10-20
 
