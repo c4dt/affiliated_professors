@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-24",
-  "slug": "matthias-grossglauser",
-  "name": "Matthias Grossglauser",
-  "lab": "Information and Network Dynamics Laboratory (INDY)",
-  "one_sentence_summary": "Matthias Grossglauser leads EPFL's INDY Lab, researching machine learning, stochastic networks, and discrete choice models with applications in reinforcement learning, LLM alignment, causal inference, graph clustering, and recommender systems.",
-  "matrix_summary": "Two previously untracked INDY Lab papers have surfaced: a **new ICML 2025 paper** on provably efficient recommender systems from pairwise comparison data (Sankagiri, Etesami, Grossglauser), and a **May 2026 arXiv preprint** on probe-free causal intervention in LLMs (HDMI/LA-HDMI), deepening the lab's growing LLM/causal-AI research thread. A further Nov 2025 preprint extends hierarchical clustering theory beyond binary trees.",
+  "date": "2026-12-25",
+  "slug": "nate-foster",
+  "name": "Nate Foster",
+  "lab": "Networked Systems Abstractions Lab (LASER)",
+  "one_sentence_summary": "Nate Foster leads EPFL's LASeR lab, designing programming languages and formal verification tools for networked systems, with flagship contributions to NetKAT, P4, and consistent network updates.",
+  "matrix_summary": "Two notable developments for Nate Foster's LASeR lab: *A Fast Quantitative Analyzer for NetKAT* has been accepted at **POPL 2027** (top PL venue), and a new preprint, **Peregrine**, introduces a language-agnostic, formally verified intermediate representation for packet-processing compilers, with correctness proofs in Rocq.",
   "significant": true,
-  "profile_path": "professors/MATTHIAS-GROSSGLAUSER.md"
+  "profile_path": "professors/NATE-FOSTER.md"
 }
