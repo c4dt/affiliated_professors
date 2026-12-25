@@ -10,7 +10,7 @@
 **ORCID:** [0000-0002-6557-684X](https://orcid.org/0000-0002-6557-684X)  
 **OpenAlex:** [A5013378091](https://openalex.org/A5013378091)  
 
-Nate Foster leads EPFL's LASeR lab, developing programming languages and formal verification tools for networked systems, with flagship contributions to NetKAT, P4, and consistent network updates.
+Nate Foster leads EPFL's LASeR lab, designing programming languages and formal verification tools for networked systems, with flagship contributions to NetKAT, P4, and consistent network updates.
 
 ## Key research
 
@@ -18,10 +18,17 @@ Nate Foster leads EPFL's LASeR lab, developing programming languages and formal 
 - [EPFL People Page](https://people.epfl.ch/nate.foster)
 - [Weighted NetKAT (PLDI 2026)](https://doi.org/10.1145/3808318)
 - [NEST: Network Enforced Session Types (ECOOP 2026)](https://doi.org/10.4230/lipics.ecoop.2026.17)
-- [A Fast Quantitative Analyzer for NetKAT (arXiv 2026)](https://arxiv.org/abs/2607.14420)
-- [KATch: A Fast Symbolic Verifier for NetKAT (PLDI 2024)](https://doi.org/10.1145/3656454)
+- [A Fast Quantitative Analyzer for NetKAT (POPL 2027)](https://arxiv.org/abs/2607.14420)
+- [Peregrine: Language-Agnostic Packet Processing IR (arXiv 2026)](https://arxiv.org/abs/2610.32639)
 
 ## Changelog
+
+### 2026-12-25
+
+### 2026-11-XX
+
+- **POPL 2027 acceptance**: *A Fast Quantitative Analyzer for NetKAT* (arXiv:2607.14420) has been accepted at POPL 2027 — the LASeR website lists this as a November 2026 news item, upgrading the paper's status from arXiv preprint to a top-tier PL venue acceptance.
+- **New preprint (October 2026)**: *Peregrine: A Language-Agnostic Packet Processing Intermediate Representation with Formal Guarantees* (arXiv:2610.32639, submitted 23 Oct 2026) — proposes a formally verified IR to consolidate compiler infrastructure across network DSLs (P4, etc.), with a Rocq-proven equivalence checker; co-authored with Rhee, Gao, Narayana, Tassarotti, and Sivaraman.
 
 ### 2026-10-21
 

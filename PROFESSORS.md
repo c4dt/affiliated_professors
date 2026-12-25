@@ -222,11 +222,11 @@ Matthias Grossglauser leads EPFL's INDY Lab, researching machine learning, stoch
 Miranda Wei is an incoming EPFL Tenure-Track Assistant Professor (fall 2026) whose research sits at the intersection of security & privacy, HCI, and feminist STS, with a focus on online abuse, digital safety threats, and sociotechnically-informed approaches to harm reduction.
 
 ### [Nate Foster](professors/NATE-FOSTER.md)
-*Networked Systems Abstractions Lab (LASER)* · last updated 2026-10-21 · ✅ reviewed
+*Networked Systems Abstractions Lab (LASER)* · last updated 2026-12-25 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/nate.foster) · [laser.epfl.ch](https://laser.epfl.ch/) · [ORCID 0000-0002-6557-684X](https://orcid.org/0000-0002-6557-684X) · [OpenAlex A5013378091](https://openalex.org/A5013378091)
 
-Nate Foster leads EPFL's LASeR lab, developing programming languages and formal verification tools for networked systems, with flagship contributions to NetKAT, P4, and consistent network updates.
+Nate Foster leads EPFL's LASeR lab, designing programming languages and formal verification tools for networked systems, with flagship contributions to NetKAT, P4, and consistent network updates.
 
 ### [Nicolas Flammarion](professors/NICOLAS-FLAMMARION.md)
 *Theory of Machine Learning Laboratory (TML)* · last updated 2026-10-22 · ✅ reviewed
