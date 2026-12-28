@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-25",
-  "slug": "nate-foster",
-  "name": "Nate Foster",
-  "lab": "Networked Systems Abstractions Lab (LASER)",
-  "one_sentence_summary": "Nate Foster leads EPFL's LASeR lab, designing programming languages and formal verification tools for networked systems, with flagship contributions to NetKAT, P4, and consistent network updates.",
-  "matrix_summary": "Two notable developments for Nate Foster's LASeR lab: *A Fast Quantitative Analyzer for NetKAT* has been accepted at **POPL 2027** (top PL venue), and a new preprint, **Peregrine**, introduces a language-agnostic, formally verified intermediate representation for packet-processing compilers, with correctness proofs in Rocq.",
+  "date": "2026-12-28",
+  "slug": "nicolas-flammarion",
+  "name": "Nicolas Flammarion",
+  "lab": "Theory of Machine Learning Laboratory (TML)",
+  "one_sentence_summary": "Nicolas Flammarion leads the TML lab at EPFL, developing theoretical and algorithmic foundations for machine learning with a focus on transformer/in-context learning theory, fine-tuning dynamics, LLM post-training (RL sharpening), and stochastic optimization.",
+  "matrix_summary": "TML lab has a NeurIPS 2026 paper accepted: *Differentiable Exact Learning* introduces Differentiable Finite-State Transducers that provably learn exact arithmetic and Turing-machine simulation algorithms. A second new preprint, *Controlling Sharpening in LLM Post-Training* (with ETH's Andreas Krause), proposes KAPPO \u2014 a principled, optimizer-agnostic framework for controlling sharpening in RL-based LLM post-training at single-completion cost.",
   "significant": true,
-  "profile_path": "professors/NATE-FOSTER.md"
+  "profile_path": "professors/NICOLAS-FLAMMARION.md"
 }

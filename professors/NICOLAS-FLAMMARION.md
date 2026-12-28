@@ -9,18 +9,30 @@
 **Web:** [epfl.ch](https://www.epfl.ch/labs/tml/)  
 **OpenAlex:** [A5061093552](https://openalex.org/A5061093552)  
 
-Nicolas Flammarion leads the Theory of Machine Learning Laboratory (TML) at EPFL, developing algorithmic and theoretical foundations for machine learning with a focus on transformer theory, in-context learning, fine-tuning dynamics, LLM robustness/unlearning, and stochastic optimization.
+Nicolas Flammarion leads the TML lab at EPFL, developing theoretical and algorithmic foundations for machine learning with a focus on transformer/in-context learning theory, fine-tuning dynamics, LLM post-training (RL sharpening), and stochastic optimization.
 
 ## Key research
 
 - [TML Lab Website](https://www.epfl.ch/labs/tml/)
 - [TML Publications](https://www.epfl.ch/labs/tml/publications/)
 - [Google Scholar Profile](https://scholar.google.com/citations?user=7nVGYfgAAAAJ&hl)
+- [arXiv: Differentiable Exact Learning (NeurIPS 2026)](https://doi.org/10.48550/arxiv.2611.21486)
+- [arXiv: Controlling Sharpening in LLM Post-Training (Nov 2026)](https://doi.org/10.48550/arxiv.2611.03146)
 - [arXiv: Induction Heads Interpolate N-Grams (Jul 2026)](https://doi.org/10.48550/arxiv.2607.02800)
-- [arXiv: Two-Timescale Fine-tuning Provably Learns New Features (Sep 2026)](https://doi.org/10.48550/arxiv.2609.34667)
-- [arXiv: Learning Distributions from Samples and Qualities (Oct 2026)](https://doi.org/10.48550/arxiv.2610.17956)
 
 ## Changelog
+
+### 2026-12-28
+
+### 2026-12-xx
+
+- **Two new preprints** since the last update (2026-10-22):
+  - *Differentiable Exact Learning* (Nov 16, 2026) — **accepted at NeurIPS 2026**. Introduces Differentiable Finite-State Transducers (DFSTs) that achieve extreme length generalization on arithmetic and universal-simulation tasks from tiny datasets; proves exact equivalence between learned neural controllers and target algorithms. Code is publicly available at [github.com/fanagor/DEL](https://github.com/fanagor/DEL).
+  - *Controlling Sharpening in LLM Post-Training* (Nov 2, 2026, with Andreas Krause) — derives optimal policies for KL-regularized pass@k/max@k objectives in closed form; introduces KAPPO (k Adaptive Pressure for Policy Optimization), an optimizer-agnostic method that controls sharpening in RL fine-tuning of LLMs, achieving multi-completion @k performance at single-completion cost.
+- **On the Adversarial Robustness of Discrete Image Tokenizers** (arXiv Feb 2026) has now been published in *Transactions on Machine Learning Research* (TMLR, Dec 2026).
+- **FuseLIP** (arXiv Jun 2025) also published in *TMLR* (Aug 2026), now with 7 citations.
+- **Mikhail Terekhov (2026)** newly listed among past EPFL PhD students (thesis defended 2026), joining Aditya Vardhan Varre (2026) and the three 2024 graduates.
+- Notable citation velocity: *Chain-of-Frames* at CVPR 2026 has 46 citations; *HalluHard* at 26; *Jailbreaking Leading Safety-Aligned LLMs* (ICLR 2025) has reached 722 citations.
 
 ### 2026-10-22
 

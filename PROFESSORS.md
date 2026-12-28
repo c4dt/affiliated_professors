@@ -229,11 +229,11 @@ Miranda Wei is an incoming EPFL Tenure-Track Assistant Professor (fall 2026) who
 Nate Foster leads EPFL's LASeR lab, designing programming languages and formal verification tools for networked systems, with flagship contributions to NetKAT, P4, and consistent network updates.
 
 ### [Nicolas Flammarion](professors/NICOLAS-FLAMMARION.md)
-*Theory of Machine Learning Laboratory (TML)* · last updated 2026-10-22 · ✅ reviewed
+*Theory of Machine Learning Laboratory (TML)* · last updated 2026-12-28 · ✅ reviewed
 
 [EPFL profile](https://people.epfl.ch/nicolas.flammarion) · [epfl.ch](https://www.epfl.ch/labs/tml/) · [OpenAlex A5061093552](https://openalex.org/A5061093552)
 
-Nicolas Flammarion leads the Theory of Machine Learning Laboratory (TML) at EPFL, developing algorithmic and theoretical foundations for machine learning with a focus on transformer theory, in-context learning, fine-tuning dynamics, LLM robustness/unlearning, and stochastic optimization.
+Nicolas Flammarion leads the TML lab at EPFL, developing theoretical and algorithmic foundations for machine learning with a focus on transformer/in-context learning theory, fine-tuning dynamics, LLM post-training (RL sharpening), and stochastic optimization.
 
 ### [Paolo Ienne](professors/PAOLO-IENNE.md)
 *Processor Architecture Laboratory (LAP)* · last updated 2026-10-23 · ✅ reviewed
