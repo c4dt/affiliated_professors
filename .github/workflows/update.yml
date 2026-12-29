@@ -1,13 +1,13 @@
 name: update-professor
 
-on:
-  schedule:
-    - cron: '37 4 * * 1-5'      # weekdays, off-peak minute (UTC; may drift ~15 min)
-  workflow_dispatch:
-    inputs:
-      slug:
-        description: Professor slug to update (blank = least-recently-updated)
-        required: false
+#on:
+#  schedule:
+#    - cron: '37 4 * * 1-5'      # weekdays, off-peak minute (UTC; may drift ~15 min)
+#  workflow_dispatch:
+#    inputs:
+#      slug:
+#        description: Professor slug to update (blank = least-recently-updated)
+#        required: false
 
 permissions:
   contents: write
